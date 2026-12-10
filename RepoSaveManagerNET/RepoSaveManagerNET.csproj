@@ -7,7 +7,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationIcon>windows.ico</ApplicationIcon>
-    <Version>1.0</Version>
+    <Version>1.0.1</Version>
     <Authors>Marco Antonio Guerrero Lopez (KunLibertad)</Authors>
     <Product>RepoSaveManagerNET</Product>
     <Copyright>Copyright © 2026 Marco Antonio Guerrero Lopez</Copyright>

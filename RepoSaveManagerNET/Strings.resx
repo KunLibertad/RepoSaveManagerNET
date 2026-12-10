@@ -241,7 +241,7 @@
   <data name="AutoBackups" xml:space="preserve"><value>Respaldos automáticos</value></data>
   <data name="AutoBackupActive" xml:space="preserve"><value>Respaldo automático activo</value></data>
   <data name="AutoBackupDelayed" xml:space="preserve"><value>Respaldo automático pendiente</value></data>
-  <data name="AutoBackupHint" xml:space="preserve"><value>Se conserva la última versión válida de cada partida mientras el administrador está abierto.</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>Mientras el administrador está abierto, se conservan hasta cuatro versiones válidas por partida.</value></data>
   <data name="AutoBackupDelayedHint" xml:space="preserve"><value>Alguna partida no se pudo copiar. Se conserva el respaldo anterior y se volverá a intentar.</value></data>
   <data name="LaunchGame" xml:space="preserve"><value>Jugar R.E.P.O.</value></data>
   <data name="LaunchGameFailed" xml:space="preserve"><value>No se pudo iniciar R.E.P.O. Comprueba que Steam esté instalado.</value></data>

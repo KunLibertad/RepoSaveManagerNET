@@ -241,7 +241,7 @@
   <data name="AutoBackups" xml:space="preserve"><value>Automatic backups</value></data>
   <data name="AutoBackupActive" xml:space="preserve"><value>Automatic backup active</value></data>
   <data name="AutoBackupDelayed" xml:space="preserve"><value>Automatic backup pending</value></data>
-  <data name="AutoBackupHint" xml:space="preserve"><value>The latest readable version of each save is kept while the manager is open.</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>Up to four readable versions of each save are kept while the manager is open.</value></data>
   <data name="AutoBackupDelayedHint" xml:space="preserve"><value>A save could not be copied. Its previous backup is retained and the manager will retry.</value></data>
   <data name="LaunchGame" xml:space="preserve"><value>Play R.E.P.O.</value></data>
   <data name="LaunchGameFailed" xml:space="preserve"><value>Could not launch R.E.P.O. Check that Steam is installed.</value></data>

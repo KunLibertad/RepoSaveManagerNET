@@ -4,11 +4,13 @@ using System.Threading.Channels;
 namespace RepoSaveManagerNET;
 
 /// <summary>
-/// Keeps the latest readable revision of each game slot outside the game's save directory.
+/// Keeps recent readable revisions of each game slot outside the game's save directory.
 /// A single background worker serializes captures. Periodic scans cover missed file events.
 /// </summary>
 internal sealed class AutoBackupMonitor : IDisposable
 {
+    private const int PreviousRevisionsToKeep = 3;
+
     private readonly record struct FileStamp(long Length, DateTime LastWriteTimeUtc)
     {
         public static FileStamp? Read(string path)
@@ -117,16 +119,26 @@ internal sealed class AutoBackupMonitor : IDisposable
     }
 
     /// <summary>
-    /// Removes an automatic snapshot and records the deleted revision so it stays deleted until the save changes.
+    /// Removes an automatic snapshot. Deleting the latest also suppresses recapture of that revision.
     /// </summary>
     public void DeleteSnapshot(string path)
     {
         string expected = SaveFiles.SlotPath(backupFolder, Path.GetFileName(path), SaveFiles.IsNested(path));
-        if (!SaveFiles.IsSlot(path) || !string.Equals(path, expected, StringComparison.OrdinalIgnoreCase))
+        if (!SaveFiles.IsSlot(path))
             throw new InvalidDataException(UiLanguage.T("InvalidSlot"));
 
         lock (snapshotGate)
         {
+            if (!string.Equals(path, expected, StringComparison.OrdinalIgnoreCase))
+            {
+                if (!SaveFiles.AutomaticHistory(backupFolder, Path.GetFileName(path))
+                    .Contains(path, StringComparer.OrdinalIgnoreCase))
+                    throw new InvalidDataException(UiLanguage.T("InvalidSlot"));
+
+                SaveFiles.DeleteHistoricalBackup(path);
+                return;
+            }
+
             byte[] snapshot = SaveFiles.ReadShared(path, out _);
             SaveFiles.WriteAtomically(DeletedRevisionPath(path), SHA256.HashData(snapshot));
             File.Delete(path);
@@ -144,12 +156,14 @@ internal sealed class AutoBackupMonitor : IDisposable
 
         byte[] data = SaveFiles.ReadShared(path, out DateTime lastWriteTimeUtc);
         var source = new FileStamp(data.LongLength, lastWriteTimeUtc);
+        byte[]? previous = null;
+        DateTime previousTimeUtc = default;
         if (backupStamp is not null)
         {
-            byte[] backup = SaveFiles.ReadShared(destination, out DateTime backupTimeUtc);
-            if (backup.AsSpan().SequenceEqual(data))
+            previous = SaveFiles.ReadShared(destination, out previousTimeUtc);
+            if (previous.AsSpan().SequenceEqual(data))
             {
-                captured[path] = (source, new FileStamp(backup.LongLength, backupTimeUtc));
+                captured[path] = (source, new FileStamp(previous.LongLength, previousTimeUtc));
                 return false;
             }
         }
@@ -165,10 +179,30 @@ internal sealed class AutoBackupMonitor : IDisposable
 
         // Validate the exact bytes being copied so partial writes can't replace a readable snapshot.
         SaveDocument.FromBytes(data);
+        if (previous is not null)
+            Archive(destination, previous, previousTimeUtc);
+
         SaveFiles.WriteAtomically(destination, data, lastWriteTimeUtc: lastWriteTimeUtc);
         File.Delete(DeletedRevisionPath(destination));
         captured[path] = (source, source);
         return true;
+    }
+
+    private void Archive(string destination, byte[] data, DateTime lastWriteTimeUtc)
+    {
+        string name = Path.GetFileName(destination);
+        string history = SaveFiles.AutomaticHistoryFolder(backupFolder, name);
+        string revisionFolder = Path.Combine(history, Convert.ToHexString(SHA256.HashData(data)));
+        string snapshot = SaveFiles.SlotPath(revisionFolder, name, SaveFiles.IsNested(destination));
+        if (!File.Exists(snapshot))
+            SaveFiles.WriteAtomically(snapshot, data, lastWriteTimeUtc: lastWriteTimeUtc);
+
+        // Always retain the revision being replaced, including when the user restored an older save.
+        foreach (string expired in SaveFiles.AutomaticHistory(backupFolder, name)
+            .Where(path => !string.Equals(path, snapshot, StringComparison.OrdinalIgnoreCase))
+            .OrderByDescending(File.GetCreationTimeUtc)
+            .Skip(PreviousRevisionsToKeep - 1))
+            SaveFiles.DeleteHistoricalBackup(expired);
     }
 
     private static string DeletedRevisionPath(string path) => Path.ChangeExtension(path, ".deleted");

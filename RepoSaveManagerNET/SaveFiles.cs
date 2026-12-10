@@ -48,6 +48,45 @@ internal static partial class SaveFiles
         ? Directory.EnumerateDirectories(BackupFolder).SelectMany(GameSaves)
         : [];
 
+    public static IEnumerable<string> AutomaticBackups(string folder) =>
+        GameSaves(folder).Concat(AutomaticHistory(folder));
+
+    public static IEnumerable<string> AutomaticHistory(string folder, string? slotName = null)
+    {
+        string history = Path.Combine(folder, "History");
+        if (slotName is not null)
+            return HistoryForSlot(AutomaticHistoryFolder(folder, slotName));
+
+        return Directory.Exists(history)
+            ? Directory.EnumerateDirectories(history).SelectMany(HistoryForSlot)
+            : [];
+    }
+
+    private static IEnumerable<string> HistoryForSlot(string folder) => Directory.Exists(folder)
+        ? Directory.EnumerateDirectories(folder).SelectMany(GameSaves)
+        : [];
+
+    public static string AutomaticHistoryFolder(string folder, string slotName) =>
+        Path.Combine(folder, "History", Path.GetFileNameWithoutExtension(slotName));
+
+    public static void DeleteHistoricalBackup(string path)
+    {
+        File.Delete(path);
+        string directory = Path.GetDirectoryName(path)!;
+        if (IsNested(path))
+        {
+            DeleteEmptyDirectory(directory);
+            directory = Path.GetDirectoryName(directory)!;
+        }
+        DeleteEmptyDirectory(directory);
+    }
+
+    private static void DeleteEmptyDirectory(string directory)
+    {
+        if (Directory.Exists(directory) && !Directory.EnumerateFileSystemEntries(directory).Any())
+            Directory.Delete(directory);
+    }
+
     /// <summary>
     /// Removes a game slot and the numbered recovery copies R.E.P.O. keeps beside it.
     /// </summary>

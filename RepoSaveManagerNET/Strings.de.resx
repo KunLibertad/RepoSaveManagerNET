@@ -241,7 +241,7 @@
   <data name="AutoBackups" xml:space="preserve"><value>Automatische Sicherungen</value></data>
   <data name="AutoBackupActive" xml:space="preserve"><value>Automatische Sicherung aktiv</value></data>
   <data name="AutoBackupDelayed" xml:space="preserve"><value>Automatische Sicherung ausstehend</value></data>
-  <data name="AutoBackupHint" xml:space="preserve"><value>Solange die Verwaltung geöffnet ist, bleibt die letzte lesbare Version jedes Spielstands erhalten.</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>Solange die Verwaltung geöffnet ist, bleiben bis zu vier lesbare Versionen jedes Spielstands erhalten.</value></data>
   <data name="AutoBackupDelayedHint" xml:space="preserve"><value>Ein Spielstand konnte nicht kopiert werden. Die vorherige Sicherung bleibt erhalten und der Vorgang wird wiederholt.</value></data>
   <data name="LaunchGame" xml:space="preserve"><value>R.E.P.O. spielen</value></data>
   <data name="LaunchGameFailed" xml:space="preserve"><value>R.E.P.O. konnte nicht gestartet werden. Prüfe, ob Steam installiert ist.</value></data>

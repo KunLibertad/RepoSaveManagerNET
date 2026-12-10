@@ -139,7 +139,7 @@ public partial class Form1 : Form
         var gamePaths = SaveFiles.GameSaves(SaveFiles.GameFolder)
             .OrderByDescending(File.GetLastWriteTime).ToArray();
         var backups = SaveFiles.Backups().OrderByDescending(File.GetCreationTime).ToArray();
-        var automatic = SaveFiles.GameSaves(SaveFiles.AutoBackupFolder)
+        var automatic = SaveFiles.AutomaticBackups(SaveFiles.AutoBackupFolder)
             .OrderByDescending(File.GetLastWriteTime).ToArray();
 
         saves.BeginUpdate();
@@ -215,6 +215,26 @@ public partial class Form1 : Form
                 (document.Value("playerNames") as JsonObject)?.Count.ToString() ?? "—",
                 date, T("Available")]);
             row.ToolTipText = path;
+            if (source == SaveSource.AutomaticBackup)
+            {
+                var names = document.Value("playerNames") as JsonObject;
+                if (document.StatGroup("playerHealth") is { Count: > 0 } health)
+                {
+                    string players = string.Join(", ", health.Select(player =>
+                        $"{names?[player.Key]?.ToString() ?? player.Key} ({player.Value})"));
+                    row.ToolTipText += $"{Environment.NewLine}{T("CurrentHealth")}: {players}";
+                }
+
+                if (document.StatGroup("itemStatBattery") is { Count: > 0 } batteries)
+                {
+                    string charges = string.Join(", ", batteries
+                        .Select(item => item.Value).OfType<JsonValue>()
+                        .Select(value => value.TryGetValue<int>(out int charge) ? (int?)charge : null)
+                        .OfType<int>().Order().Select(charge => $"{charge}%"));
+                    if (charges.Length > 0)
+                        row.ToolTipText += $"{Environment.NewLine}{T("ItemBattery")}: {charges}";
+                }
+            }
             readable = true;
         }
         // Keep unreadable saves visible so the list can show which files could not be opened.

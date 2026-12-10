@@ -31,8 +31,10 @@ internal sealed class SaveDocument
 
     public JsonObject Root { get; }
     // ES3 wraps top-level entries in objects whose "value" property contains the actual data.
-    public JsonObject? Stats => (Root["dictionaryOfDictionaries"] as JsonObject)?["value"]
-        is JsonObject groups ? groups["runStats"] as JsonObject : null;
+    public JsonObject? Stats => StatGroup("runStats");
+
+    public JsonObject? StatGroup(string key) =>
+        Value("dictionaryOfDictionaries") is JsonObject groups ? groups[key] as JsonObject : null;
 
     public JsonNode? Value(string key) => (Root[key] as JsonObject)?["value"];
 

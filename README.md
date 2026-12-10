@@ -4,7 +4,7 @@ RepoSaveManagerNET is an independent Windows save manager and editor for R.E.P.O
 
 ## Install
 
-Download `RepoSaveManagerNET-1.0-win-x64-Setup.exe` from [GitHub Releases](https://github.com/KunLibertad/RepoSaveManagerNET/releases). The x64 installer includes the .NET Desktop Runtime and installs for the current Windows user. Launch **RepoSaveManagerNET** from the Start menu.
+Download the Windows x64 installer from [GitHub Releases](https://github.com/KunLibertad/RepoSaveManagerNET/releases). The installer includes the .NET Desktop Runtime and installs for the current Windows user. Launch **RepoSaveManagerNET** from the Start menu.
 
 ## Features
 
@@ -12,7 +12,7 @@ Download `RepoSaveManagerNET-1.0-win-x64-Setup.exe` from [GitHub Releases](https
 - Inspect and edit gameplay values, with translated names and descriptions. Informational and technical fields are displayed separately.
 - Browse the 62-item shop catalog and add items to a save with the supported Steam build of R.E.P.O. v0.5.4.
 - Create manual backups, recover saves from backups, and delete individual saves or backups after confirmation.
-- Keep the latest readable revision of each local save in a separate automatic backup folder while the manager is open. In multiplayer, run the manager on the computer that owns the local save.
+- Keep up to four readable revisions of each local save while the manager is open. After a wipe, close R.E.P.O. and choose an earlier revision under **Automatic backups** if the latest contains depleted health or batteries. Hover over a backup to inspect the saved health and charges. In multiplayer, run the manager on the host's computer.
 - Launch R.E.P.O. through Steam.
 - Switch among Spanish, English, Japanese, Russian, German, Swedish and Simplified Chinese.
 

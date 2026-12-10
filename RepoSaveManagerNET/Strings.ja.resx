@@ -241,7 +241,7 @@
   <data name="AutoBackups" xml:space="preserve"><value>自動バックアップ</value></data>
   <data name="AutoBackupActive" xml:space="preserve"><value>自動バックアップ有効</value></data>
   <data name="AutoBackupDelayed" xml:space="preserve"><value>自動バックアップ待機中</value></data>
-  <data name="AutoBackupHint" xml:space="preserve"><value>このアプリが開いている間、各セーブの最新の読み込み可能な版を保存します。</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>このアプリが開いている間、各セーブの読み込み可能な版を最大4件保存します。</value></data>
   <data name="AutoBackupDelayedHint" xml:space="preserve"><value>コピーできなかったセーブがあります。前回のバックアップを保持し、再試行します。</value></data>
   <data name="LaunchGame" xml:space="preserve"><value>R.E.P.O. をプレイ</value></data>
   <data name="LaunchGameFailed" xml:space="preserve"><value>R.E.P.O. を起動できませんでした。Steam がインストールされているか確認してください。</value></data>

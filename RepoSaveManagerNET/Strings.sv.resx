@@ -241,7 +241,7 @@
   <data name="AutoBackups" xml:space="preserve"><value>Automatiska säkerhetskopior</value></data>
   <data name="AutoBackupActive" xml:space="preserve"><value>Automatisk säkerhetskopiering aktiv</value></data>
   <data name="AutoBackupDelayed" xml:space="preserve"><value>Automatisk säkerhetskopiering väntar</value></data>
-  <data name="AutoBackupHint" xml:space="preserve"><value>Den senaste läsbara versionen av varje sparfil sparas medan hanteraren är öppen.</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>Upp till fyra läsbara versioner av varje sparfil sparas medan hanteraren är öppen.</value></data>
   <data name="AutoBackupDelayedHint" xml:space="preserve"><value>En sparfil kunde inte kopieras. Föregående kopia behålls och ett nytt försök görs.</value></data>
   <data name="LaunchGame" xml:space="preserve"><value>Spela R.E.P.O.</value></data>
   <data name="LaunchGameFailed" xml:space="preserve"><value>Det gick inte att starta R.E.P.O. Kontrollera att Steam är installerat.</value></data>

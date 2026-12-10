@@ -241,7 +241,7 @@
   <data name="AutoBackups" xml:space="preserve"><value>Автоматические копии</value></data>
   <data name="AutoBackupActive" xml:space="preserve"><value>Автосохранение копий включено</value></data>
   <data name="AutoBackupDelayed" xml:space="preserve"><value>Автокопирование ожидает</value></data>
-  <data name="AutoBackupHint" xml:space="preserve"><value>Пока менеджер открыт, сохраняется последняя читаемая версия каждого сохранения.</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>Пока менеджер открыт, для каждого сохранения хранится до четырёх читаемых версий.</value></data>
   <data name="AutoBackupDelayedHint" xml:space="preserve"><value>Не удалось скопировать одно из сохранений. Предыдущая копия сохранена, попытка будет повторена.</value></data>
   <data name="LaunchGame" xml:space="preserve"><value>Играть в R.E.P.O.</value></data>
   <data name="LaunchGameFailed" xml:space="preserve"><value>Не удалось запустить R.E.P.O. Убедитесь, что Steam установлен.</value></data>
