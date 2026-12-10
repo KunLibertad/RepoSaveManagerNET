@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>R.E.P.O. — Administrador de partidas</value></data>
+  <data name="Open" xml:space="preserve"><value>Abrir archivo…</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Actualizar</value></data>
+  <data name="Edit" xml:space="preserve"><value>Editar…</value></data>
+  <data name="Backup" xml:space="preserve"><value>Crear respaldo</value></data>
+  <data name="Restore" xml:space="preserve"><value>Restaurar…</value></data>
+  <data name="Language" xml:space="preserve"><value>Idioma</value></data>
+  <data name="Slot" xml:space="preserve"><value>Partida</value></data>
+  <data name="Team" xml:space="preserve"><value>Equipo</value></data>
+  <data name="Level" xml:space="preserve"><value>Nivel</value></data>
+  <data name="Money" xml:space="preserve"><value>Dinero</value></data>
+  <data name="Players" xml:space="preserve"><value>Jugadores</value></data>
+  <data name="Date" xml:space="preserve"><value>Fecha y hora</value></data>
+  <data name="Status" xml:space="preserve"><value>Estado</value></data>
+  <data name="GameSaves" xml:space="preserve"><value>Partidas del juego</value></data>
+  <data name="Backups" xml:space="preserve"><value>Respaldos</value></data>
+  <data name="Empty" xml:space="preserve"><value>No se encontraron partidas. Usa Abrir archivo para elegir un archivo ES3.</value></data>
+  <data name="Counts" xml:space="preserve"><value>Partidas del juego: {0} · Respaldos: {1}</value></data>
+  <data name="Available" xml:space="preserve"><value>Disponible</value></data>
+  <data name="ReadError" xml:space="preserve"><value>Error de lectura</value></data>
+  <data name="OpenTitle" xml:space="preserve"><value>Abrir partida de R.E.P.O.</value></data>
+  <data name="SaveFilter" xml:space="preserve"><value>Partidas de R.E.P.O.</value></data>
+  <data name="Saved" xml:space="preserve"><value>Cambios guardados.</value></data>
+  <data name="BackedUp" xml:space="preserve"><value>Respaldo creado.</value></data>
+  <data name="ConfirmRestore" xml:space="preserve"><value>¿Restaurar {0}? Si existe, se respaldará la partida actual.</value></data>
+  <data name="Restored" xml:space="preserve"><value>Partida restaurada.</value></data>
+  <data name="EditorTitle" xml:space="preserve"><value>Editar partida — {0}</value></data>
+  <data name="EditValue" xml:space="preserve"><value>Editar valor</value></data>
+  <data name="Save" xml:space="preserve"><value>Guardar</value></data>
+  <data name="Search" xml:space="preserve"><value>Buscar campo o valor</value></data>
+  <data name="Field" xml:space="preserve"><value>Campo</value></data>
+  <data name="Value" xml:space="preserve"><value>Valor</value></data>
+  <data name="Type" xml:space="preserve"><value>Tipo</value></data>
+  <data name="String" xml:space="preserve"><value>Texto</value></data>
+  <data name="Number" xml:space="preserve"><value>Número</value></data>
+  <data name="Boolean" xml:space="preserve"><value>Booleano</value></data>
+  <data name="Null" xml:space="preserve"><value>Nulo</value></data>
+  <data name="NullError" xml:space="preserve"><value>El valor es nulo y el archivo no indica qué tipo admite este campo.</value></data>
+  <data name="OK" xml:space="preserve"><value>Aceptar</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="InvalidNumber" xml:space="preserve"><value>Escribe un número válido. Usa un punto para los decimales.</value></data>
+  <data name="InvalidBoolean" xml:space="preserve"><value>Escribe true o false.</value></data>
+  <data name="Discard" xml:space="preserve"><value>¿Cerrar y descartar los cambios?</value></data>
+  <data name="InvalidSlot" xml:space="preserve"><value>El nombre del archivo no corresponde a una ranura de R.E.P.O.</value></data>
+  <data name="InvalidES3" xml:space="preserve"><value>El archivo no tiene el formato cifrado ES3.</value></data>
+  <data name="InvalidSave" xml:space="preserve"><value>El archivo no contiene una partida de R.E.P.O.</value></data>
+  <data name="SaveChanged" xml:space="preserve"><value>La partida cambió en el disco. Vuelve a abrirla antes de editar.</value></data>
+  <data name="GameplayFields" xml:space="preserve"><value>Jugabilidad</value></data>
+  <data name="InformationFields" xml:space="preserve"><value>Solo información</value></data>
+  <data name="TechnicalFields" xml:space="preserve"><value>Datos técnicos o desconocidos</value></data>
+  <data name="Description" xml:space="preserve"><value>Descripción</value></data>
+  <data name="UnknownDescription" xml:space="preserve"><value>Campo sin documentar de esta versión o de un mod.</value></data>
+  <data name="TeamRenamed" xml:space="preserve"><value>Nombre del equipo cambiado</value></data>
+  <data name="TeamDesc" xml:space="preserve"><value>Nombre con el que aparece el equipo.</value></data>
+  <data name="TeamRenamedDesc" xml:space="preserve"><value>Indica si se cambió el nombre del equipo.</value></data>
+  <data name="SaveDate" xml:space="preserve"><value>Fecha de la partida</value></data>
+  <data name="SaveDateDesc" xml:space="preserve"><value>Fecha registrada dentro de la partida.</value></data>
+  <data name="PlayTime" xml:space="preserve"><value>Tiempo jugado</value></data>
+  <data name="PlayTimeDesc" xml:space="preserve"><value>Tiempo de juego acumulado en segundos.</value></data>
+  <data name="SaveVersion" xml:space="preserve"><value>Versión del guardado</value></data>
+  <data name="SaveVersionDesc" xml:space="preserve"><value>Versión del formato que registra el juego.</value></data>
+  <data name="PlayerName" xml:space="preserve"><value>Nombre del jugador</value></data>
+  <data name="PlayerNameDesc" xml:space="preserve"><value>Nombre registrado para este identificador de jugador.</value></data>
+  <data name="CurrentLevel" xml:space="preserve"><value>Nivel de la partida</value></data>
+  <data name="CurrentLevelDesc" xml:space="preserve"><value>Índice de nivel guardado de la partida.</value></data>
+  <data name="MoneyDesc" xml:space="preserve"><value>Saldo disponible para compras, expresado en miles.</value></data>
+  <data name="Lives" xml:space="preserve"><value>Vidas restantes</value></data>
+  <data name="LivesDesc" xml:space="preserve"><value>Vidas que le quedan al equipo en la partida.</value></data>
+  <data name="Crystals" xml:space="preserve"><value>Cristales de la estación</value></data>
+  <data name="CrystalsDesc" xml:space="preserve"><value>Cantidad de cristales registrada para la estación de carga del camión.</value></data>
+  <data name="TruckCharge" xml:space="preserve"><value>Carga de la estación</value></data>
+  <data name="TruckChargeDesc" xml:space="preserve"><value>Energía restante de la estación de carga del camión, en porcentaje.</value></data>
+  <data name="Haul" xml:space="preserve"><value>Botín acumulado</value></data>
+  <data name="HaulDesc" xml:space="preserve"><value>Valor de botín acumulado que registra la partida.</value></data>
+  <data name="Checkpoint" xml:space="preserve"><value>Punto de guardado</value></data>
+  <data name="CheckpointDesc" xml:space="preserve"><value>Marcador interno del punto de guardado de la partida.</value></data>
+  <data name="CurrentHealth" xml:space="preserve"><value>Salud actual</value></data>
+  <data name="CurrentHealthDesc" xml:space="preserve"><value>Puntos de salud actuales del jugador.</value></data>
+  <data name="Purchased" xml:space="preserve"><value>Unidades compradas</value></data>
+  <data name="PurchasedDesc" xml:space="preserve"><value>Cantidad registrada que el juego usa para reponer el objeto en el camión.</value></data>
+  <data name="PurchasedTotal" xml:space="preserve"><value>Compras acumuladas</value></data>
+  <data name="PurchasedTotalDesc" xml:space="preserve"><value>Contador acumulado de compras de este objeto.</value></data>
+  <data name="UpgradePurchases" xml:space="preserve"><value>Mejoras compradas</value></data>
+  <data name="UpgradePurchasesDesc" xml:space="preserve"><value>Contador de compras de esta mejora registrado para la partida.</value></data>
+  <data name="ItemBattery" xml:space="preserve"><value>Batería del objeto</value></data>
+  <data name="ItemBatteryDesc" xml:space="preserve"><value>Carga guardada de esta unidad del objeto.</value></data>
+  <data name="ItemId" xml:space="preserve"><value>Registro del objeto</value></data>
+  <data name="ItemIdDesc" xml:space="preserve"><value>Valor interno que el juego registra para esta unidad del objeto.</value></data>
+  <data name="CopyNumber" xml:space="preserve"><value>{0} (unidad {1})</value></data>
+  <data name="QualifiedField" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="HealthUpgrade" xml:space="preserve"><value>Mejora de salud máxima</value></data>
+  <data name="StaminaUpgrade" xml:space="preserve"><value>Mejora de energía</value></data>
+  <data name="SpeedUpgrade" xml:space="preserve"><value>Mejora de velocidad al correr</value></data>
+  <data name="StrengthUpgrade" xml:space="preserve"><value>Mejora de fuerza de agarre</value></data>
+  <data name="RangeUpgrade" xml:space="preserve"><value>Mejora de alcance de agarre</value></data>
+  <data name="CrouchUpgrade" xml:space="preserve"><value>Mejora de descanso agachado</value></data>
+  <data name="ExtraJumpUpgrade" xml:space="preserve"><value>Mejora de salto adicional</value></data>
+  <data name="LaunchUpgrade" xml:space="preserve"><value>Mejora de impulso de voltereta</value></data>
+  <data name="ClimbUpgrade" xml:space="preserve"><value>Mejora de escalada en voltereta</value></data>
+  <data name="WingsUpgrade" xml:space="preserve"><value>Mejora de alas en voltereta</value></data>
+  <data name="MapUpgrade" xml:space="preserve"><value>Mejora de jugadores en el mapa</value></data>
+  <data name="HeadUpgrade" xml:space="preserve"><value>Mejora de batería de la cabeza</value></data>
+  <data name="ThrowUpgrade" xml:space="preserve"><value>Mejora de lanzamiento</value></data>
+  <data name="MediumCart" xml:space="preserve"><value>Carrito mediano</value></data>
+  <data name="SledgeHammer" xml:space="preserve"><value>Mazo</value></data>
+  <data name="Handgun" xml:space="preserve"><value>Pistola</value></data>
+  <data name="FeatherDrone" xml:space="preserve"><value>Dron pluma</value></data>
+  <data name="MediumHealthPack" xml:space="preserve"><value>Botiquín mediano</value></data>
+  <data name="SmallHealthPack" xml:space="preserve"><value>Botiquín pequeño</value></data>
+  <data name="PowerCrystal" xml:space="preserve"><value>Cristal de energía</value></data>
+  <data name="HealthUpgradeDesc" xml:space="preserve"><value>Aumenta la salud máxima del jugador.</value></data>
+  <data name="StaminaUpgradeDesc" xml:space="preserve"><value>Aumenta la energía disponible para correr.</value></data>
+  <data name="SpeedUpgradeDesc" xml:space="preserve"><value>Aumenta la velocidad al correr.</value></data>
+  <data name="StrengthUpgradeDesc" xml:space="preserve"><value>Aumenta la fuerza al agarrar objetos.</value></data>
+  <data name="RangeUpgradeDesc" xml:space="preserve"><value>Permite agarrar objetos desde más lejos.</value></data>
+  <data name="CrouchUpgradeDesc" xml:space="preserve"><value>Mejora la recuperación de energía al descansar agachado.</value></data>
+  <data name="ExtraJumpUpgradeDesc" xml:space="preserve"><value>Añade saltos en el aire.</value></data>
+  <data name="LaunchUpgradeDesc" xml:space="preserve"><value>Mejora el impulso de la voltereta.</value></data>
+  <data name="ClimbUpgradeDesc" xml:space="preserve"><value>Mejora la capacidad de trepar durante una voltereta.</value></data>
+  <data name="WingsUpgradeDesc" xml:space="preserve"><value>Mejora las alas que se usan durante la voltereta.</value></data>
+  <data name="MapUpgradeDesc" xml:space="preserve"><value>Mejora la información de jugadores que muestra el mapa.</value></data>
+  <data name="HeadUpgradeDesc" xml:space="preserve"><value>Mejora la batería de la cabeza tras morir.</value></data>
+  <data name="ThrowUpgradeDesc" xml:space="preserve"><value>Mejora la capacidad de lanzar objetos.</value></data>
+  <data name="FieldsTab" xml:space="preserve"><value>Campos</value></data>
+  <data name="ShopTab" xml:space="preserve"><value>Objetos de la tienda</value></data>
+  <data name="ShopSearch" xml:space="preserve"><value>Buscar objetos</value></data>
+  <data name="ShopItem" xml:space="preserve"><value>Objeto</value></data>
+  <data name="ShopQuantity" xml:space="preserve"><value>En la partida</value></data>
+  <data name="ShopAdd" xml:space="preserve"><value>Añadir</value></data>
+  <data name="ShopUnits" xml:space="preserve"><value>Unidades para añadir</value></data>
+  <data name="ShopPending" xml:space="preserve"><value>Pulsa Guardar para aplicar los cambios a la partida.</value></data>
+  <data name="ShopUnsupported" xml:space="preserve"><value>El catálogo es de R.E.P.O. {0}. Instala esa versión en Steam para añadir objetos.</value></data>
+  <data name="ShopIncompatible" xml:space="preserve"><value>Los índices de objetos de esta partida no coinciden con el catálogo.</value></data>
+  <data name="ShopBadData" xml:space="preserve"><value>La partida contiene datos incompatibles para este objeto.</value></data>
+  <data name="ShopAtLimit" xml:space="preserve"><value>Se alcanzó el límite de este objeto.</value></data>
+  <data name="ShopAdded" xml:space="preserve"><value>Añadido a los cambios pendientes. Pulsa Guardar para aplicarlos.</value></data>
+  <data name="ShopWeapons" xml:space="preserve"><value>Armas</value></data>
+  <data name="ShopExplosives" xml:space="preserve"><value>Granadas y minas</value></data>
+  <data name="ShopEquipment" xml:space="preserve"><value>Herramientas</value></data>
+  <data name="ShopTransport" xml:space="preserve"><value>Transporte</value></data>
+  <data name="ShopSupplies" xml:space="preserve"><value>Suministros</value></data>
+  <data name="ShopUpgrades" xml:space="preserve"><value>Mejoras</value></data>
+  <data name="ShopNoResults" xml:space="preserve"><value>No se encontraron objetos.</value></data>
+  <data name="CartCannon" xml:space="preserve"><value>Cañón C.A.R.T.</value></data>
+  <data name="CartLaser" xml:space="preserve"><value>Láser C.A.R.T.</value></data>
+  <data name="PocketCart" xml:space="preserve"><value>C.A.R.T. de bolsillo</value></data>
+  <data name="RechargeDrone" xml:space="preserve"><value>Dron de recarga</value></data>
+  <data name="IndestructibleDrone" xml:space="preserve"><value>Dron indestructible</value></data>
+  <data name="RollDrone" xml:space="preserve"><value>Dron rodante</value></data>
+  <data name="ZeroGravityDrone" xml:space="preserve"><value>Dron antigravedad</value></data>
+  <data name="DuckBucket" xml:space="preserve"><value>Cubeta para patos</value></data>
+  <data name="ExtractionTracker" xml:space="preserve"><value>Rastreador de extracción</value></data>
+  <data name="TapedGrenades" xml:space="preserve"><value>Granadas encintadas</value></data>
+  <data name="ExplosiveGrenade" xml:space="preserve"><value>Granada explosiva</value></data>
+  <data name="HumanGrenade" xml:space="preserve"><value>Granada humana</value></data>
+  <data name="ShockwaveGrenade" xml:space="preserve"><value>Granada de onda expansiva</value></data>
+  <data name="StunGrenade" xml:space="preserve"><value>Granada aturdidora</value></data>
+  <data name="PhotonBlaster" xml:space="preserve"><value>Bláster de fotones</value></data>
+  <data name="HumanGun" xml:space="preserve"><value>Pistola humana</value></data>
+  <data name="PulsePistol" xml:space="preserve"><value>Pistola de pulsos</value></data>
+  <data name="Shotgun" xml:space="preserve"><value>Escopeta</value></data>
+  <data name="Boltzap" xml:space="preserve"><value>Boltzap</value></data>
+  <data name="TranqGun" xml:space="preserve"><value>Pistola tranquilizante</value></data>
+  <data name="LargeHealthPack" xml:space="preserve"><value>Botiquín grande</value></data>
+  <data name="LeafBlower" xml:space="preserve"><value>Soplador de hojas</value></data>
+  <data name="BaseballBat" xml:space="preserve"><value>Bate de béisbol</value></data>
+  <data name="FryingPan" xml:space="preserve"><value>Sartén</value></data>
+  <data name="InflatableHammer" xml:space="preserve"><value>Martillo inflable</value></data>
+  <data name="Prodzap" xml:space="preserve"><value>Prodzap</value></data>
+  <data name="Sword" xml:space="preserve"><value>Espada</value></data>
+  <data name="AdventureCable" xml:space="preserve"><value>Cable de aventura humano</value></data>
+  <data name="ExplosiveMine" xml:space="preserve"><value>Mina explosiva</value></data>
+  <data name="ShockwaveMine" xml:space="preserve"><value>Mina de onda expansiva</value></data>
+  <data name="Trapzap" xml:space="preserve"><value>Trapzap</value></data>
+  <data name="ZeroGravityOrb" xml:space="preserve"><value>Orbe antigravedad</value></data>
+  <data name="PhaseBridge" xml:space="preserve"><value>Puente de fase</value></data>
+  <data name="Defibro" xml:space="preserve"><value>Defibro</value></data>
+  <data name="RubberDuck" xml:space="preserve"><value>Pato de goma</value></data>
+  <data name="RollStaff" xml:space="preserve"><value>Bastón de giro</value></data>
+  <data name="VoidStaff" xml:space="preserve"><value>Bastón del vacío</value></data>
+  <data name="ZeroGravityStaff" xml:space="preserve"><value>Bastón antigravedad</value></data>
+  <data name="ValuableTracker" xml:space="preserve"><value>Rastreador de objetos valiosos</value></data>
+  <data name="Scout" xml:space="preserve"><value>Scout</value></data>
+  <data name="Hauler" xml:space="preserve"><value>Hauler</value></data>
+  <data name="Walkies" xml:space="preserve"><value>Walkie-talkies Semibot</value></data>
+  <data name="RechargeOrb" xml:space="preserve"><value>Orbe de recarga</value></data>
+  <data name="CartCannonEffect" xml:space="preserve"><value>Cañón que se monta en el C.A.R.T.</value></data>
+  <data name="CartLaserEffect" xml:space="preserve"><value>Emite un rayo desde el C.A.R.T.</value></data>
+  <data name="MediumCartEffect" xml:space="preserve"><value>Carrito para transportar objetos valiosos.</value></data>
+  <data name="PocketCartEffect" xml:space="preserve"><value>Carrito compacto que cabe en el inventario.</value></data>
+  <data name="RechargeDroneEffect" xml:space="preserve"><value>Recarga un objeto al acoplarse a él.</value></data>
+  <data name="FeatherDroneEffect" xml:space="preserve"><value>Aligera el objeto al que se acopla.</value></data>
+  <data name="IndestructibleDroneEffect" xml:space="preserve"><value>Protege de daños al objeto al que se acopla.</value></data>
+  <data name="RollDroneEffect" xml:space="preserve"><value>Hace rodar al objetivo al que se acopla.</value></data>
+  <data name="ZeroGravityDroneEffect" xml:space="preserve"><value>Elimina la gravedad del objetivo al que se acopla.</value></data>
+  <data name="DuckBucketEffect" xml:space="preserve"><value>Sirve para atrapar monstruos pequeños.</value></data>
+  <data name="ExtractionTrackerEffect" xml:space="preserve"><value>Localiza puntos de extracción cercanos.</value></data>
+  <data name="TapedGrenadesEffect" xml:space="preserve"><value>La explosión dispersa otras granadas.</value></data>
+  <data name="ExplosiveGrenadeEffect" xml:space="preserve"><value>Explosivo arrojadizo.</value></data>
+  <data name="HumanGrenadeEffect" xml:space="preserve"><value>Granada explosiva de la tienda secreta.</value></data>
+  <data name="ShockwaveGrenadeEffect" xml:space="preserve"><value>Emite una onda que empuja a los objetivos cercanos.</value></data>
+  <data name="StunGrenadeEffect" xml:space="preserve"><value>Aturde a los objetivos cercanos.</value></data>
+  <data name="HandgunEffect" xml:space="preserve"><value>Pistola portátil de disparo único.</value></data>
+  <data name="PhotonBlasterEffect" xml:space="preserve"><value>Arma portátil que dispara un rayo.</value></data>
+  <data name="HumanGunEffect" xml:space="preserve"><value>Revólver de la tienda secreta que puede fallar al disparar.</value></data>
+  <data name="PulsePistolEffect" xml:space="preserve"><value>Empuja al objetivo con un disparo de onda expansiva.</value></data>
+  <data name="ShotgunEffect" xml:space="preserve"><value>Dispara varios proyectiles a la vez.</value></data>
+  <data name="BoltzapEffect" xml:space="preserve"><value>Arma a distancia que aturde al acertar.</value></data>
+  <data name="TranqGunEffect" xml:space="preserve"><value>Aturde a los enemigos con un dardo tranquilizante.</value></data>
+  <data name="LargeHealthPackEffect" xml:space="preserve"><value>Restablece hasta 100 puntos de salud.</value></data>
+  <data name="MediumHealthPackEffect" xml:space="preserve"><value>Restablece hasta 50 puntos de salud.</value></data>
+  <data name="SmallHealthPackEffect" xml:space="preserve"><value>Restablece hasta 25 puntos de salud.</value></data>
+  <data name="LeafBlowerEffect" xml:space="preserve"><value>Genera una corriente de aire que empuja objetos.</value></data>
+  <data name="BaseballBatEffect" xml:space="preserve"><value>Arma cuerpo a cuerpo que repele a los enemigos.</value></data>
+  <data name="FryingPanEffect" xml:space="preserve"><value>Arma cuerpo a cuerpo de impacto.</value></data>
+  <data name="InflatableHammerEffect" xml:space="preserve"><value>Martillo ligero que puede explotar al golpear.</value></data>
+  <data name="SledgeHammerEffect" xml:space="preserve"><value>Mazo pesado para golpear a corta distancia.</value></data>
+  <data name="ProdzapEffect" xml:space="preserve"><value>Aturde a los enemigos al golpearlos de cerca.</value></data>
+  <data name="SwordEffect" xml:space="preserve"><value>Hoja para atacar cuerpo a cuerpo.</value></data>
+  <data name="AdventureCableEffect" xml:space="preserve"><value>Se balancea como un látigo para atrapar objetivos.</value></data>
+  <data name="ExplosiveMineEffect" xml:space="preserve"><value>Mina que detona al activarse.</value></data>
+  <data name="ShockwaveMineEffect" xml:space="preserve"><value>Mina que genera una onda de empuje.</value></data>
+  <data name="TrapzapEffect" xml:space="preserve"><value>Mina que aturde al activarse.</value></data>
+  <data name="RechargeOrbEffect" xml:space="preserve"><value>Recarga los objetos dentro de su área de efecto.</value></data>
+  <data name="ZeroGravityOrbEffect" xml:space="preserve"><value>Crea una zona de gravedad cero.</value></data>
+  <data name="PhaseBridgeEffect" xml:space="preserve"><value>Despliega un puente extensible para cruzar huecos.</value></data>
+  <data name="PowerCrystalEffect" xml:space="preserve"><value>Añade 17 puntos porcentuales de carga a la estación del camión, hasta el 100 %.</value></data>
+  <data name="DefibroEffect" xml:space="preserve"><value>Permite revivir a un semibot.</value></data>
+  <data name="RubberDuckEffect" xml:space="preserve"><value>Objeto arrojadizo que rebota y puede explotar.</value></data>
+  <data name="RollStaffEffect" xml:space="preserve"><value>Lanza un proyectil que hace rodar al objetivo.</value></data>
+  <data name="VoidStaffEffect" xml:space="preserve"><value>Crea una atracción en el punto de impacto.</value></data>
+  <data name="ZeroGravityStaffEffect" xml:space="preserve"><value>Aplica un efecto de gravedad cero al objetivo.</value></data>
+  <data name="ValuableTrackerEffect" xml:space="preserve"><value>Detecta objetos valiosos cercanos.</value></data>
+  <data name="ScoutEffect" xml:space="preserve"><value>Vehículo compacto para desplazarse.</value></data>
+  <data name="HaulerEffect" xml:space="preserve"><value>Vehículo con espacio para transportar objetos pequeños.</value></data>
+  <data name="WalkiesEffect" xml:space="preserve"><value>Par de radios para comunicarse a distancia.</value></data>
+  <data name="AutoBackups" xml:space="preserve"><value>Respaldos automáticos</value></data>
+  <data name="AutoBackupActive" xml:space="preserve"><value>Respaldo automático activo</value></data>
+  <data name="AutoBackupDelayed" xml:space="preserve"><value>Respaldo automático pendiente</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>Se conserva la última versión válida de cada partida mientras el administrador está abierto.</value></data>
+  <data name="AutoBackupDelayedHint" xml:space="preserve"><value>Alguna partida no se pudo copiar. Se conserva el respaldo anterior y se volverá a intentar.</value></data>
+  <data name="LaunchGame" xml:space="preserve"><value>Jugar R.E.P.O.</value></data>
+  <data name="LaunchGameFailed" xml:space="preserve"><value>No se pudo iniciar R.E.P.O. Comprueba que Steam esté instalado.</value></data>
+  <data name="DeleteSave" xml:space="preserve"><value>Eliminar…</value></data>
+  <data name="ConfirmDeleteSave" xml:space="preserve"><value>¿Eliminar permanentemente «{0}»?&#10;{1} · {2}</value></data>
+  <data name="DeleteGameCopies" xml:space="preserve"><value>También se eliminarán las copias internas de esta ranura creadas por R.E.P.O.</value></data>
+  <data name="SaveDeleted" xml:space="preserve"><value>Archivo eliminado.</value></data>
+  <data name="About" xml:space="preserve"><value>Acerca de…</value></data>
+  <data name="AboutVersion" xml:space="preserve"><value>RepoSaveManagerNET · Versión {0}</value></data>
+  <data name="AboutAuthor" xml:space="preserve"><value>Creado por {0}.</value></data>
+  <data name="AboutGame" xml:space="preserve"><value>R.E.P.O. pertenece a semiwork, su desarrollador y editor. Esta herramienta es independiente y no está afiliada a semiwork.</value></data>
+  <data name="AboutFugue" xml:space="preserve"><value>Iconos Fugue de Yusuke Kamiyamane. Licencia Creative Commons Attribution 3.0 Unported.</value></data>
+  <data name="AboutLicense" xml:space="preserve"><value>Licencia del programa: GNU General Public License, versión 2.</value></data>
+  <data name="AboutClose" xml:space="preserve"><value>Cerrar</value></data>
+</root>

@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>R.E.P.O. — 存档管理器</value></data>
+  <data name="Open" xml:space="preserve"><value>打开文件…</value></data>
+  <data name="Refresh" xml:space="preserve"><value>刷新</value></data>
+  <data name="Edit" xml:space="preserve"><value>编辑…</value></data>
+  <data name="Backup" xml:space="preserve"><value>创建备份</value></data>
+  <data name="Restore" xml:space="preserve"><value>恢复…</value></data>
+  <data name="Language" xml:space="preserve"><value>语言</value></data>
+  <data name="Slot" xml:space="preserve"><value>存档</value></data>
+  <data name="Team" xml:space="preserve"><value>队伍</value></data>
+  <data name="Level" xml:space="preserve"><value>关卡</value></data>
+  <data name="Money" xml:space="preserve"><value>金钱</value></data>
+  <data name="Players" xml:space="preserve"><value>玩家</value></data>
+  <data name="Date" xml:space="preserve"><value>日期和时间</value></data>
+  <data name="Status" xml:space="preserve"><value>状态</value></data>
+  <data name="GameSaves" xml:space="preserve"><value>游戏存档</value></data>
+  <data name="Backups" xml:space="preserve"><value>备份</value></data>
+  <data name="Empty" xml:space="preserve"><value>未找到存档。请使用“打开文件”选择 ES3 文件。</value></data>
+  <data name="Counts" xml:space="preserve"><value>游戏存档：{0} · 备份：{1}</value></data>
+  <data name="Available" xml:space="preserve"><value>可用</value></data>
+  <data name="ReadError" xml:space="preserve"><value>读取失败</value></data>
+  <data name="OpenTitle" xml:space="preserve"><value>打开 R.E.P.O. 存档</value></data>
+  <data name="SaveFilter" xml:space="preserve"><value>R.E.P.O. 存档</value></data>
+  <data name="Saved" xml:space="preserve"><value>已保存更改。</value></data>
+  <data name="BackedUp" xml:space="preserve"><value>已创建备份。</value></data>
+  <data name="ConfirmRestore" xml:space="preserve"><value>要恢复 {0} 吗？如果当前存档存在，将先创建备份。</value></data>
+  <data name="Restored" xml:space="preserve"><value>已恢复存档。</value></data>
+  <data name="EditorTitle" xml:space="preserve"><value>编辑存档 — {0}</value></data>
+  <data name="EditValue" xml:space="preserve"><value>编辑值</value></data>
+  <data name="Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Search" xml:space="preserve"><value>搜索字段或值</value></data>
+  <data name="Field" xml:space="preserve"><value>字段</value></data>
+  <data name="Value" xml:space="preserve"><value>值</value></data>
+  <data name="Type" xml:space="preserve"><value>类型</value></data>
+  <data name="String" xml:space="preserve"><value>文本</value></data>
+  <data name="Number" xml:space="preserve"><value>数字</value></data>
+  <data name="Boolean" xml:space="preserve"><value>布尔值</value></data>
+  <data name="Null" xml:space="preserve"><value>空值</value></data>
+  <data name="NullError" xml:space="preserve"><value>该值为 null，文件未指定此字段的类型。</value></data>
+  <data name="OK" xml:space="preserve"><value>确定</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="InvalidNumber" xml:space="preserve"><value>请输入有效数字，并使用英文句点作为小数点。</value></data>
+  <data name="InvalidBoolean" xml:space="preserve"><value>请输入 true 或 false。</value></data>
+  <data name="Discard" xml:space="preserve"><value>要关闭并放弃更改吗？</value></data>
+  <data name="InvalidSlot" xml:space="preserve"><value>文件名与 R.E.P.O. 存档槽不匹配。</value></data>
+  <data name="InvalidES3" xml:space="preserve"><value>文件不是加密的 ES3 格式。</value></data>
+  <data name="InvalidSave" xml:space="preserve"><value>文件不包含 R.E.P.O. 存档。</value></data>
+  <data name="SaveChanged" xml:space="preserve"><value>磁盘上的存档已更改。请重新打开后再编辑。</value></data>
+  <data name="GameplayFields" xml:space="preserve"><value>游戏数值</value></data>
+  <data name="InformationFields" xml:space="preserve"><value>仅供参考</value></data>
+  <data name="TechnicalFields" xml:space="preserve"><value>技术或未知数据</value></data>
+  <data name="Description" xml:space="preserve"><value>说明</value></data>
+  <data name="UnknownDescription" xml:space="preserve"><value>当前版本或模组中的未记录字段。</value></data>
+  <data name="TeamRenamed" xml:space="preserve"><value>队名已更改</value></data>
+  <data name="TeamDesc" xml:space="preserve"><value>界面显示的队伍名称。</value></data>
+  <data name="TeamRenamedDesc" xml:space="preserve"><value>表示队名是否曾被更改。</value></data>
+  <data name="SaveDate" xml:space="preserve"><value>存档日期</value></data>
+  <data name="SaveDateDesc" xml:space="preserve"><value>存档中记录的日期。</value></data>
+  <data name="PlayTime" xml:space="preserve"><value>游玩时长</value></data>
+  <data name="PlayTimeDesc" xml:space="preserve"><value>以秒为单位的累计游玩时间。</value></data>
+  <data name="SaveVersion" xml:space="preserve"><value>存档格式版本</value></data>
+  <data name="SaveVersionDesc" xml:space="preserve"><value>游戏记录的存档格式版本。</value></data>
+  <data name="PlayerName" xml:space="preserve"><value>玩家名称</value></data>
+  <data name="PlayerNameDesc" xml:space="preserve"><value>此玩家 ID 对应的存档名称。</value></data>
+  <data name="CurrentLevel" xml:space="preserve"><value>本局关卡</value></data>
+  <data name="CurrentLevelDesc" xml:space="preserve"><value>本局保存的关卡索引。</value></data>
+  <data name="MoneyDesc" xml:space="preserve"><value>可用于购买的余额，以千为单位。</value></data>
+  <data name="Lives" xml:space="preserve"><value>剩余生命次数</value></data>
+  <data name="LivesDesc" xml:space="preserve"><value>本局队伍剩余的生命次数。</value></data>
+  <data name="Crystals" xml:space="preserve"><value>充电站水晶</value></data>
+  <data name="CrystalsDesc" xml:space="preserve"><value>卡车充电站记录的水晶数量。</value></data>
+  <data name="TruckCharge" xml:space="preserve"><value>充电站电量</value></data>
+  <data name="TruckChargeDesc" xml:space="preserve"><value>卡车充电站的剩余电量百分比。</value></data>
+  <data name="Haul" xml:space="preserve"><value>回收总额</value></data>
+  <data name="HaulDesc" xml:space="preserve"><value>存档记录的累计回收价值。</value></data>
+  <data name="Checkpoint" xml:space="preserve"><value>存档检查点</value></data>
+  <data name="CheckpointDesc" xml:space="preserve"><value>本局存档使用的内部检查点标记。</value></data>
+  <data name="CurrentHealth" xml:space="preserve"><value>当前生命值</value></data>
+  <data name="CurrentHealthDesc" xml:space="preserve"><value>该玩家当前的生命值。</value></data>
+  <data name="Purchased" xml:space="preserve"><value>已购数量</value></data>
+  <data name="PurchasedDesc" xml:space="preserve"><value>游戏用来在卡车中恢复该物品的记录数量。</value></data>
+  <data name="PurchasedTotal" xml:space="preserve"><value>累计购买量</value></data>
+  <data name="PurchasedTotalDesc" xml:space="preserve"><value>此物品的累计购买计数。</value></data>
+  <data name="UpgradePurchases" xml:space="preserve"><value>升级购买量</value></data>
+  <data name="UpgradePurchasesDesc" xml:space="preserve"><value>本局记录的此升级购买次数。</value></data>
+  <data name="ItemBattery" xml:space="preserve"><value>物品电量</value></data>
+  <data name="ItemBatteryDesc" xml:space="preserve"><value>此物品实例保存的电量。</value></data>
+  <data name="ItemId" xml:space="preserve"><value>物品记录</value></data>
+  <data name="ItemIdDesc" xml:space="preserve"><value>游戏对此物品实例记录的内部值。</value></data>
+  <data name="CopyNumber" xml:space="preserve"><value>{0}（第 {1} 件）</value></data>
+  <data name="QualifiedField" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="HealthUpgrade" xml:space="preserve"><value>最大生命值升级</value></data>
+  <data name="StaminaUpgrade" xml:space="preserve"><value>耐力升级</value></data>
+  <data name="SpeedUpgrade" xml:space="preserve"><value>冲刺速度升级</value></data>
+  <data name="StrengthUpgrade" xml:space="preserve"><value>抓握力量升级</value></data>
+  <data name="RangeUpgrade" xml:space="preserve"><value>抓取距离升级</value></data>
+  <data name="CrouchUpgrade" xml:space="preserve"><value>蹲伏恢复升级</value></data>
+  <data name="ExtraJumpUpgrade" xml:space="preserve"><value>额外跳跃升级</value></data>
+  <data name="LaunchUpgrade" xml:space="preserve"><value>翻滚发射升级</value></data>
+  <data name="ClimbUpgrade" xml:space="preserve"><value>翻滚攀爬升级</value></data>
+  <data name="WingsUpgrade" xml:space="preserve"><value>翻滚飞翼升级</value></data>
+  <data name="MapUpgrade" xml:space="preserve"><value>地图玩家显示升级</value></data>
+  <data name="HeadUpgrade" xml:space="preserve"><value>死亡头部电池升级</value></data>
+  <data name="ThrowUpgrade" xml:space="preserve"><value>投掷升级</value></data>
+  <data name="MediumCart" xml:space="preserve"><value>中型手推车</value></data>
+  <data name="SledgeHammer" xml:space="preserve"><value>大锤</value></data>
+  <data name="Handgun" xml:space="preserve"><value>手枪</value></data>
+  <data name="FeatherDrone" xml:space="preserve"><value>羽毛无人机</value></data>
+  <data name="MediumHealthPack" xml:space="preserve"><value>中型医疗包</value></data>
+  <data name="SmallHealthPack" xml:space="preserve"><value>小型医疗包</value></data>
+  <data name="PowerCrystal" xml:space="preserve"><value>能量水晶</value></data>
+  <data name="HealthUpgradeDesc" xml:space="preserve"><value>提高玩家的最大生命值。</value></data>
+  <data name="StaminaUpgradeDesc" xml:space="preserve"><value>增加可用于冲刺的耐力。</value></data>
+  <data name="SpeedUpgradeDesc" xml:space="preserve"><value>提高冲刺速度。</value></data>
+  <data name="StrengthUpgradeDesc" xml:space="preserve"><value>提高抓握物品的力量。</value></data>
+  <data name="RangeUpgradeDesc" xml:space="preserve"><value>允许玩家从更远处抓取物品。</value></data>
+  <data name="CrouchUpgradeDesc" xml:space="preserve"><value>提高蹲伏休息时的耐力恢复。</value></data>
+  <data name="ExtraJumpUpgradeDesc" xml:space="preserve"><value>增加空中跳跃次数。</value></data>
+  <data name="LaunchUpgradeDesc" xml:space="preserve"><value>增强翻滚时的发射推力。</value></data>
+  <data name="ClimbUpgradeDesc" xml:space="preserve"><value>增强翻滚时的攀爬能力。</value></data>
+  <data name="WingsUpgradeDesc" xml:space="preserve"><value>强化翻滚时使用的飞翼。</value></data>
+  <data name="MapUpgradeDesc" xml:space="preserve"><value>改善地图上显示的玩家信息。</value></data>
+  <data name="HeadUpgradeDesc" xml:space="preserve"><value>强化死亡后的头部电池。</value></data>
+  <data name="ThrowUpgradeDesc" xml:space="preserve"><value>增强投掷物品的能力。</value></data>
+  <data name="FieldsTab" xml:space="preserve"><value>字段</value></data>
+  <data name="ShopTab" xml:space="preserve"><value>商店物品</value></data>
+  <data name="ShopSearch" xml:space="preserve"><value>搜索物品</value></data>
+  <data name="ShopItem" xml:space="preserve"><value>物品</value></data>
+  <data name="ShopQuantity" xml:space="preserve"><value>存档数量</value></data>
+  <data name="ShopAdd" xml:space="preserve"><value>添加</value></data>
+  <data name="ShopUnits" xml:space="preserve"><value>添加数量</value></data>
+  <data name="ShopPending" xml:space="preserve"><value>选择“保存”以将更改写入存档。</value></data>
+  <data name="ShopUnsupported" xml:space="preserve"><value>此目录适用于 R.E.P.O. {0}。请在 Steam 上安装该版本以添加物品。</value></data>
+  <data name="ShopIncompatible" xml:space="preserve"><value>此存档的物品索引与目录不匹配。</value></data>
+  <data name="ShopBadData" xml:space="preserve"><value>此存档包含与该物品不兼容的数据。</value></data>
+  <data name="ShopAtLimit" xml:space="preserve"><value>此物品已达到数量上限。</value></data>
+  <data name="ShopAdded" xml:space="preserve"><value>已加入待保存的更改。选择“保存”以应用。</value></data>
+  <data name="ShopWeapons" xml:space="preserve"><value>武器</value></data>
+  <data name="ShopExplosives" xml:space="preserve"><value>手榴弹与地雷</value></data>
+  <data name="ShopEquipment" xml:space="preserve"><value>装备</value></data>
+  <data name="ShopTransport" xml:space="preserve"><value>运输</value></data>
+  <data name="ShopSupplies" xml:space="preserve"><value>补给品</value></data>
+  <data name="ShopUpgrades" xml:space="preserve"><value>升级</value></data>
+  <data name="ShopNoResults" xml:space="preserve"><value>未找到物品。</value></data>
+  <data name="CartCannon" xml:space="preserve"><value>C.A.R.T. 加农炮</value></data>
+  <data name="CartLaser" xml:space="preserve"><value>C.A.R.T. 激光炮</value></data>
+  <data name="PocketCart" xml:space="preserve"><value>便携 C.A.R.T.</value></data>
+  <data name="RechargeDrone" xml:space="preserve"><value>充电无人机</value></data>
+  <data name="IndestructibleDrone" xml:space="preserve"><value>无敌无人机</value></data>
+  <data name="RollDrone" xml:space="preserve"><value>滚动无人机</value></data>
+  <data name="ZeroGravityDrone" xml:space="preserve"><value>零重力无人机</value></data>
+  <data name="DuckBucket" xml:space="preserve"><value>鸭子桶</value></data>
+  <data name="ExtractionTracker" xml:space="preserve"><value>撤离点探测器</value></data>
+  <data name="TapedGrenades" xml:space="preserve"><value>胶带捆绑手榴弹</value></data>
+  <data name="ExplosiveGrenade" xml:space="preserve"><value>爆炸手榴弹</value></data>
+  <data name="HumanGrenade" xml:space="preserve"><value>人类手榴弹</value></data>
+  <data name="ShockwaveGrenade" xml:space="preserve"><value>冲击波手榴弹</value></data>
+  <data name="StunGrenade" xml:space="preserve"><value>眩晕手榴弹</value></data>
+  <data name="PhotonBlaster" xml:space="preserve"><value>光子爆能枪</value></data>
+  <data name="HumanGun" xml:space="preserve"><value>人类手枪</value></data>
+  <data name="PulsePistol" xml:space="preserve"><value>脉冲手枪</value></data>
+  <data name="Shotgun" xml:space="preserve"><value>霰弹枪</value></data>
+  <data name="Boltzap" xml:space="preserve"><value>闪电枪</value></data>
+  <data name="TranqGun" xml:space="preserve"><value>麻醉枪</value></data>
+  <data name="LargeHealthPack" xml:space="preserve"><value>大型医疗包</value></data>
+  <data name="LeafBlower" xml:space="preserve"><value>吹叶机</value></data>
+  <data name="BaseballBat" xml:space="preserve"><value>棒球棍</value></data>
+  <data name="FryingPan" xml:space="preserve"><value>平底锅</value></data>
+  <data name="InflatableHammer" xml:space="preserve"><value>充气锤</value></data>
+  <data name="Prodzap" xml:space="preserve"><value>电击棒</value></data>
+  <data name="Sword" xml:space="preserve"><value>剑</value></data>
+  <data name="AdventureCable" xml:space="preserve"><value>人类探险绳</value></data>
+  <data name="ExplosiveMine" xml:space="preserve"><value>爆炸地雷</value></data>
+  <data name="ShockwaveMine" xml:space="preserve"><value>冲击波地雷</value></data>
+  <data name="Trapzap" xml:space="preserve"><value>电击陷阱</value></data>
+  <data name="ZeroGravityOrb" xml:space="preserve"><value>零重力球</value></data>
+  <data name="PhaseBridge" xml:space="preserve"><value>相位桥</value></data>
+  <data name="Defibro" xml:space="preserve"><value>复苏器</value></data>
+  <data name="RubberDuck" xml:space="preserve"><value>橡皮鸭</value></data>
+  <data name="RollStaff" xml:space="preserve"><value>翻滚法杖</value></data>
+  <data name="VoidStaff" xml:space="preserve"><value>虚空法杖</value></data>
+  <data name="ZeroGravityStaff" xml:space="preserve"><value>零重力法杖</value></data>
+  <data name="ValuableTracker" xml:space="preserve"><value>贵重物品探测器</value></data>
+  <data name="Scout" xml:space="preserve"><value>侦察车</value></data>
+  <data name="Hauler" xml:space="preserve"><value>运输车</value></data>
+  <data name="Walkies" xml:space="preserve"><value>半机械人对讲机</value></data>
+  <data name="RechargeOrb" xml:space="preserve"><value>充电球</value></data>
+  <data name="CartCannonEffect" xml:space="preserve"><value>可安装在 C.A.R.T. 上的加农炮。</value></data>
+  <data name="CartLaserEffect" xml:space="preserve"><value>从 C.A.R.T. 发射光束。</value></data>
+  <data name="MediumCartEffect" xml:space="preserve"><value>用于搬运贵重物品的手推车。</value></data>
+  <data name="PocketCartEffect" xml:space="preserve"><value>可收纳进物品栏的小推车。</value></data>
+  <data name="RechargeDroneEffect" xml:space="preserve"><value>为连接的物品充电。</value></data>
+  <data name="FeatherDroneEffect" xml:space="preserve"><value>减轻所连接物体的重量。</value></data>
+  <data name="IndestructibleDroneEffect" xml:space="preserve"><value>保护所连接的物品免受损坏。</value></data>
+  <data name="RollDroneEffect" xml:space="preserve"><value>让连接的目标滚动。</value></data>
+  <data name="ZeroGravityDroneEffect" xml:space="preserve"><value>消除所连接目标受到的重力。</value></data>
+  <data name="DuckBucketEffect" xml:space="preserve"><value>用于捕捉小型怪物。</value></data>
+  <data name="ExtractionTrackerEffect" xml:space="preserve"><value>定位附近的撤离点。</value></data>
+  <data name="TapedGrenadesEffect" xml:space="preserve"><value>爆炸后散出更多手榴弹。</value></data>
+  <data name="ExplosiveGrenadeEffect" xml:space="preserve"><value>可投掷的爆炸物。</value></data>
+  <data name="HumanGrenadeEffect" xml:space="preserve"><value>秘密商店出售的爆炸手榴弹。</value></data>
+  <data name="ShockwaveGrenadeEffect" xml:space="preserve"><value>发出冲击波并推开附近的目标。</value></data>
+  <data name="StunGrenadeEffect" xml:space="preserve"><value>使附近的目标眩晕。</value></data>
+  <data name="HandgunEffect" xml:space="preserve"><value>每次发射一枪的便携手枪。</value></data>
+  <data name="PhotonBlasterEffect" xml:space="preserve"><value>发射光束的手持武器。</value></data>
+  <data name="HumanGunEffect" xml:space="preserve"><value>秘密商店出售的左轮手枪，有时会哑火。</value></data>
+  <data name="PulsePistolEffect" xml:space="preserve"><value>用冲击波射击击退目标。</value></data>
+  <data name="ShotgunEffect" xml:space="preserve"><value>一次发射多颗弹丸。</value></data>
+  <data name="BoltzapEffect" xml:space="preserve"><value>命中时使目标眩晕的远程武器。</value></data>
+  <data name="TranqGunEffect" xml:space="preserve"><value>用麻醉飞镖使敌人眩晕。</value></data>
+  <data name="LargeHealthPackEffect" xml:space="preserve"><value>最多恢复 100 点生命值。</value></data>
+  <data name="MediumHealthPackEffect" xml:space="preserve"><value>最多恢复 50 点生命值。</value></data>
+  <data name="SmallHealthPackEffect" xml:space="preserve"><value>最多恢复 25 点生命值。</value></data>
+  <data name="LeafBlowerEffect" xml:space="preserve"><value>产生气流并推开物体。</value></data>
+  <data name="BaseballBatEffect" xml:space="preserve"><value>可击退敌人的近战武器。</value></data>
+  <data name="FryingPanEffect" xml:space="preserve"><value>钝击型近战武器。</value></data>
+  <data name="InflatableHammerEffect" xml:space="preserve"><value>击中时有可能爆炸的轻型锤。</value></data>
+  <data name="SledgeHammerEffect" xml:space="preserve"><value>用于近距离打击的重锤。</value></data>
+  <data name="ProdzapEffect" xml:space="preserve"><value>近距离击中敌人时造成眩晕。</value></data>
+  <data name="SwordEffect" xml:space="preserve"><value>用于近战攻击的利刃。</value></data>
+  <data name="AdventureCableEffect" xml:space="preserve"><value>像鞭子一样挥动以抓住目标。</value></data>
+  <data name="ExplosiveMineEffect" xml:space="preserve"><value>触发时爆炸的地雷。</value></data>
+  <data name="ShockwaveMineEffect" xml:space="preserve"><value>触发时释放冲击波的地雷。</value></data>
+  <data name="TrapzapEffect" xml:space="preserve"><value>触发时造成眩晕的地雷。</value></data>
+  <data name="RechargeOrbEffect" xml:space="preserve"><value>为作用范围内的物品充电。</value></data>
+  <data name="ZeroGravityOrbEffect" xml:space="preserve"><value>形成一片零重力区域。</value></data>
+  <data name="PhaseBridgeEffect" xml:space="preserve"><value>展开可伸缩的桥梁以跨越缺口。</value></data>
+  <data name="PowerCrystalEffect" xml:space="preserve"><value>为卡车充电站增加 17 个百分点的电量，上限为 100%。</value></data>
+  <data name="DefibroEffect" xml:space="preserve"><value>可复活半机械人。</value></data>
+  <data name="RubberDuckEffect" xml:space="preserve"><value>投掷后会弹跳且可能爆炸的物品。</value></data>
+  <data name="RollStaffEffect" xml:space="preserve"><value>发射可使目标滚动的弹体。</value></data>
+  <data name="VoidStaffEffect" xml:space="preserve"><value>在命中点产生吸引力。</value></data>
+  <data name="ZeroGravityStaffEffect" xml:space="preserve"><value>使目标进入零重力状态。</value></data>
+  <data name="ValuableTrackerEffect" xml:space="preserve"><value>探测附近的贵重物品。</value></data>
+  <data name="ScoutEffect" xml:space="preserve"><value>用于移动的紧凑型载具。</value></data>
+  <data name="HaulerEffect" xml:space="preserve"><value>可运载小物品的载具。</value></data>
+  <data name="WalkiesEffect" xml:space="preserve"><value>一对用于远程通信的对讲机。</value></data>
+  <data name="AutoBackups" xml:space="preserve"><value>自动备份</value></data>
+  <data name="AutoBackupActive" xml:space="preserve"><value>自动备份已启用</value></data>
+  <data name="AutoBackupDelayed" xml:space="preserve"><value>自动备份待处理</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>管理器打开时会保留每个存档的最新可读版本。</value></data>
+  <data name="AutoBackupDelayedHint" xml:space="preserve"><value>有存档未能复制。管理器会保留上一次备份并重试。</value></data>
+  <data name="LaunchGame" xml:space="preserve"><value>启动 R.E.P.O.</value></data>
+  <data name="LaunchGameFailed" xml:space="preserve"><value>无法启动 R.E.P.O.。请确认已安装 Steam。</value></data>
+  <data name="DeleteSave" xml:space="preserve"><value>删除…</value></data>
+  <data name="ConfirmDeleteSave" xml:space="preserve"><value>要永久删除“{0}”吗？&#10;{1} · {2}</value></data>
+  <data name="DeleteGameCopies" xml:space="preserve"><value>此存档槽的 R.E.P.O. 内部恢复副本也将被删除。</value></data>
+  <data name="SaveDeleted" xml:space="preserve"><value>文件已删除。</value></data>
+  <data name="About" xml:space="preserve"><value>关于…</value></data>
+  <data name="AboutVersion" xml:space="preserve"><value>RepoSaveManagerNET · 版本 {0}</value></data>
+  <data name="AboutAuthor" xml:space="preserve"><value>由 {0} 制作。</value></data>
+  <data name="AboutGame" xml:space="preserve"><value>R.E.P.O. 归其开发商和发行商 semiwork 所有。本工具独立开发，与 semiwork 无关联。</value></data>
+  <data name="AboutFugue" xml:space="preserve"><value>Fugue 图标由 Yusuke Kamiyamane 创作，采用 Creative Commons Attribution 3.0 Unported 许可协议。</value></data>
+  <data name="AboutLicense" xml:space="preserve"><value>应用许可：GNU General Public License 第 2 版。</value></data>
+  <data name="AboutClose" xml:space="preserve"><value>关闭</value></data>
+</root>

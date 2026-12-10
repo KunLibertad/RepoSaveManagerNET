@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>windows.ico</ApplicationIcon>
+    <Version>1.0</Version>
+    <Authors>Marco Antonio Guerrero Lopez (KunLibertad)</Authors>
+    <Product>RepoSaveManagerNET</Product>
+    <Copyright>Copyright © 2026 Marco Antonio Guerrero Lopez</Copyright>
+    <PackageLicenseExpression>GPL-2.0-only</PackageLicenseExpression>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="icons/*.png" />
+    <EmbeddedResource Include="$(ApplicationIcon)" LogicalName="RepoSaveManagerNET.ApplicationIcon.ico" />
+    <None Update="icons/ATTRIBUTION.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

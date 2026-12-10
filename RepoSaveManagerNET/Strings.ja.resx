@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>R.E.P.O. — セーブ管理</value></data>
+  <data name="Open" xml:space="preserve"><value>ファイルを開く…</value></data>
+  <data name="Refresh" xml:space="preserve"><value>更新</value></data>
+  <data name="Edit" xml:space="preserve"><value>編集…</value></data>
+  <data name="Backup" xml:space="preserve"><value>バックアップを作成</value></data>
+  <data name="Restore" xml:space="preserve"><value>復元…</value></data>
+  <data name="Language" xml:space="preserve"><value>言語</value></data>
+  <data name="Slot" xml:space="preserve"><value>セーブデータ</value></data>
+  <data name="Team" xml:space="preserve"><value>チーム</value></data>
+  <data name="Level" xml:space="preserve"><value>レベル</value></data>
+  <data name="Money" xml:space="preserve"><value>所持金</value></data>
+  <data name="Players" xml:space="preserve"><value>プレイヤー</value></data>
+  <data name="Date" xml:space="preserve"><value>日時</value></data>
+  <data name="Status" xml:space="preserve"><value>状態</value></data>
+  <data name="GameSaves" xml:space="preserve"><value>ゲームのセーブデータ</value></data>
+  <data name="Backups" xml:space="preserve"><value>バックアップ</value></data>
+  <data name="Empty" xml:space="preserve"><value>セーブデータが見つかりません。「ファイルを開く」で ES3 ファイルを選択してください。</value></data>
+  <data name="Counts" xml:space="preserve"><value>セーブデータ: {0} · バックアップ: {1}</value></data>
+  <data name="Available" xml:space="preserve"><value>使用可能</value></data>
+  <data name="ReadError" xml:space="preserve"><value>読み込みエラー</value></data>
+  <data name="OpenTitle" xml:space="preserve"><value>R.E.P.O. のセーブデータを開く</value></data>
+  <data name="SaveFilter" xml:space="preserve"><value>R.E.P.O. のセーブデータ</value></data>
+  <data name="Saved" xml:space="preserve"><value>変更を保存しました。</value></data>
+  <data name="BackedUp" xml:space="preserve"><value>バックアップを作成しました。</value></data>
+  <data name="ConfirmRestore" xml:space="preserve"><value>{0} を復元しますか？現在のセーブデータがあればバックアップします。</value></data>
+  <data name="Restored" xml:space="preserve"><value>セーブデータを復元しました。</value></data>
+  <data name="EditorTitle" xml:space="preserve"><value>セーブデータを編集 — {0}</value></data>
+  <data name="EditValue" xml:space="preserve"><value>値を編集</value></data>
+  <data name="Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Search" xml:space="preserve"><value>フィールド名または値を検索</value></data>
+  <data name="Field" xml:space="preserve"><value>フィールド</value></data>
+  <data name="Value" xml:space="preserve"><value>値</value></data>
+  <data name="Type" xml:space="preserve"><value>型</value></data>
+  <data name="String" xml:space="preserve"><value>文字列</value></data>
+  <data name="Number" xml:space="preserve"><value>数値</value></data>
+  <data name="Boolean" xml:space="preserve"><value>真偽値</value></data>
+  <data name="Null" xml:space="preserve"><value>ヌル</value></data>
+  <data name="NullError" xml:space="preserve"><value>値は null です。ファイルにはこのフィールドの型が指定されていません。</value></data>
+  <data name="OK" xml:space="preserve"><value>OK</value></data>
+  <data name="Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="InvalidNumber" xml:space="preserve"><value>有効な数値を入力してください。小数点にはピリオドを使います。</value></data>
+  <data name="InvalidBoolean" xml:space="preserve"><value>true または false を入力してください。</value></data>
+  <data name="Discard" xml:space="preserve"><value>変更を破棄して閉じますか？</value></data>
+  <data name="InvalidSlot" xml:space="preserve"><value>ファイル名が R.E.P.O. のセーブスロットと一致しません。</value></data>
+  <data name="InvalidES3" xml:space="preserve"><value>ファイルは暗号化された ES3 形式ではありません。</value></data>
+  <data name="InvalidSave" xml:space="preserve"><value>ファイルに R.E.P.O. のセーブデータが含まれていません。</value></data>
+  <data name="SaveChanged" xml:space="preserve"><value>ディスク上のセーブデータが変更されました。編集する前に開き直してください。</value></data>
+  <data name="GameplayFields" xml:space="preserve"><value>ゲームプレイ</value></data>
+  <data name="InformationFields" xml:space="preserve"><value>参照専用</value></data>
+  <data name="TechnicalFields" xml:space="preserve"><value>技術データ・不明な項目</value></data>
+  <data name="Description" xml:space="preserve"><value>説明</value></data>
+  <data name="UnknownDescription" xml:space="preserve"><value>このバージョンまたは MOD の未確認項目です。</value></data>
+  <data name="TeamRenamed" xml:space="preserve"><value>チーム名の変更履歴</value></data>
+  <data name="TeamDesc" xml:space="preserve"><value>表示されるチーム名です。</value></data>
+  <data name="TeamRenamedDesc" xml:space="preserve"><value>チーム名が変更されたかどうかを示します。</value></data>
+  <data name="SaveDate" xml:space="preserve"><value>セーブ日</value></data>
+  <data name="SaveDateDesc" xml:space="preserve"><value>セーブデータに記録された日付です。</value></data>
+  <data name="PlayTime" xml:space="preserve"><value>プレイ時間</value></data>
+  <data name="PlayTimeDesc" xml:space="preserve"><value>累計プレイ時間（秒）です。</value></data>
+  <data name="SaveVersion" xml:space="preserve"><value>セーブ形式のバージョン</value></data>
+  <data name="SaveVersionDesc" xml:space="preserve"><value>ゲームが記録した保存形式のバージョンです。</value></data>
+  <data name="PlayerName" xml:space="preserve"><value>プレイヤー名</value></data>
+  <data name="PlayerNameDesc" xml:space="preserve"><value>このプレイヤー ID に記録された名前です。</value></data>
+  <data name="CurrentLevel" xml:space="preserve"><value>進行レベル</value></data>
+  <data name="CurrentLevelDesc" xml:space="preserve"><value>セーブされた進行レベルの番号です。</value></data>
+  <data name="MoneyDesc" xml:space="preserve"><value>買い物に使える所持金（千単位）です。</value></data>
+  <data name="Lives" xml:space="preserve"><value>残りライフ</value></data>
+  <data name="LivesDesc" xml:space="preserve"><value>このランでチームに残っているライフ数です。</value></data>
+  <data name="Crystals" xml:space="preserve"><value>充電ステーションのクリスタル</value></data>
+  <data name="CrystalsDesc" xml:space="preserve"><value>トラックの充電ステーションに記録されたクリスタル数です。</value></data>
+  <data name="TruckCharge" xml:space="preserve"><value>充電ステーションの残量</value></data>
+  <data name="TruckChargeDesc" xml:space="preserve"><value>トラックの充電ステーションの残量（％）です。</value></data>
+  <data name="Haul" xml:space="preserve"><value>回収額の合計</value></data>
+  <data name="HaulDesc" xml:space="preserve"><value>このランで記録された累計回収額です。</value></data>
+  <data name="Checkpoint" xml:space="preserve"><value>保存チェックポイント</value></data>
+  <data name="CheckpointDesc" xml:space="preserve"><value>ランの内部チェックポイント値です。</value></data>
+  <data name="CurrentHealth" xml:space="preserve"><value>現在の体力</value></data>
+  <data name="CurrentHealthDesc" xml:space="preserve"><value>プレイヤーの現在の体力値です。</value></data>
+  <data name="Purchased" xml:space="preserve"><value>購入済みの個数</value></data>
+  <data name="PurchasedDesc" xml:space="preserve"><value>ゲームがトラックにアイテムを復元する際に使う個数です。</value></data>
+  <data name="PurchasedTotal" xml:space="preserve"><value>累計購入数</value></data>
+  <data name="PurchasedTotalDesc" xml:space="preserve"><value>このアイテムの累計購入数です。</value></data>
+  <data name="UpgradePurchases" xml:space="preserve"><value>アップグレード購入数</value></data>
+  <data name="UpgradePurchasesDesc" xml:space="preserve"><value>このランで記録されたアップグレードの購入数です。</value></data>
+  <data name="ItemBattery" xml:space="preserve"><value>アイテムのバッテリー</value></data>
+  <data name="ItemBatteryDesc" xml:space="preserve"><value>この個体のバッテリー残量です。</value></data>
+  <data name="ItemId" xml:space="preserve"><value>アイテムの内部記録</value></data>
+  <data name="ItemIdDesc" xml:space="preserve"><value>このアイテム個体についてゲームが記録する内部値です。</value></data>
+  <data name="CopyNumber" xml:space="preserve"><value>{0}（{1} 個目）</value></data>
+  <data name="QualifiedField" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="HealthUpgrade" xml:space="preserve"><value>最大体力アップ</value></data>
+  <data name="StaminaUpgrade" xml:space="preserve"><value>スタミナアップ</value></data>
+  <data name="SpeedUpgrade" xml:space="preserve"><value>ダッシュ速度アップ</value></data>
+  <data name="StrengthUpgrade" xml:space="preserve"><value>つかむ力アップ</value></data>
+  <data name="RangeUpgrade" xml:space="preserve"><value>つかむ距離アップ</value></data>
+  <data name="CrouchUpgrade" xml:space="preserve"><value>しゃがみ回復アップ</value></data>
+  <data name="ExtraJumpUpgrade" xml:space="preserve"><value>追加ジャンプアップ</value></data>
+  <data name="LaunchUpgrade" xml:space="preserve"><value>転がり発射アップ</value></data>
+  <data name="ClimbUpgrade" xml:space="preserve"><value>転がり登りアップ</value></data>
+  <data name="WingsUpgrade" xml:space="preserve"><value>転がりウィングアップ</value></data>
+  <data name="MapUpgrade" xml:space="preserve"><value>マップのプレイヤー表示アップ</value></data>
+  <data name="HeadUpgrade" xml:space="preserve"><value>死亡時のヘッドバッテリーアップ</value></data>
+  <data name="ThrowUpgrade" xml:space="preserve"><value>投げアップ</value></data>
+  <data name="MediumCart" xml:space="preserve"><value>中型カート</value></data>
+  <data name="SledgeHammer" xml:space="preserve"><value>大型ハンマー</value></data>
+  <data name="Handgun" xml:space="preserve"><value>ハンドガン</value></data>
+  <data name="FeatherDrone" xml:space="preserve"><value>フェザードローン</value></data>
+  <data name="MediumHealthPack" xml:space="preserve"><value>中型回復キット</value></data>
+  <data name="SmallHealthPack" xml:space="preserve"><value>小型回復キット</value></data>
+  <data name="PowerCrystal" xml:space="preserve"><value>パワークリスタル</value></data>
+  <data name="HealthUpgradeDesc" xml:space="preserve"><value>プレイヤーの最大体力を増やします。</value></data>
+  <data name="StaminaUpgradeDesc" xml:space="preserve"><value>ダッシュに使えるスタミナを増やします。</value></data>
+  <data name="SpeedUpgradeDesc" xml:space="preserve"><value>ダッシュ速度を上げます。</value></data>
+  <data name="StrengthUpgradeDesc" xml:space="preserve"><value>物をつかむ力を上げます。</value></data>
+  <data name="RangeUpgradeDesc" xml:space="preserve"><value>より遠くの物をつかめるようにします。</value></data>
+  <data name="CrouchUpgradeDesc" xml:space="preserve"><value>しゃがんで休むときのスタミナ回復を強化します。</value></data>
+  <data name="ExtraJumpUpgradeDesc" xml:space="preserve"><value>空中で跳べる回数を増やします。</value></data>
+  <data name="LaunchUpgradeDesc" xml:space="preserve"><value>転がり時の発射を強化します。</value></data>
+  <data name="ClimbUpgradeDesc" xml:space="preserve"><value>転がり中の登りを強化します。</value></data>
+  <data name="WingsUpgradeDesc" xml:space="preserve"><value>転がり中に使う翼を強化します。</value></data>
+  <data name="MapUpgradeDesc" xml:space="preserve"><value>マップのプレイヤー情報表示を強化します。</value></data>
+  <data name="HeadUpgradeDesc" xml:space="preserve"><value>死亡後のヘッドバッテリーを強化します。</value></data>
+  <data name="ThrowUpgradeDesc" xml:space="preserve"><value>物を投げる能力を強化します。</value></data>
+  <data name="FieldsTab" xml:space="preserve"><value>フィールド</value></data>
+  <data name="ShopTab" xml:space="preserve"><value>ショップアイテム</value></data>
+  <data name="ShopSearch" xml:space="preserve"><value>アイテムを検索</value></data>
+  <data name="ShopItem" xml:space="preserve"><value>アイテム</value></data>
+  <data name="ShopQuantity" xml:space="preserve"><value>保存数</value></data>
+  <data name="ShopAdd" xml:space="preserve"><value>追加</value></data>
+  <data name="ShopUnits" xml:space="preserve"><value>追加する個数</value></data>
+  <data name="ShopPending" xml:space="preserve"><value>変更をセーブデータに反映するには「保存」を押してください。</value></data>
+  <data name="ShopUnsupported" xml:space="preserve"><value>このカタログは R.E.P.O. {0} 用です。アイテムを追加するには Steam でそのバージョンをインストールしてください。</value></data>
+  <data name="ShopIncompatible" xml:space="preserve"><value>このセーブのアイテム番号はカタログと一致しません。</value></data>
+  <data name="ShopBadData" xml:space="preserve"><value>このアイテムのセーブデータに互換性のない値があります。</value></data>
+  <data name="ShopAtLimit" xml:space="preserve"><value>このアイテムは上限に達しています。</value></data>
+  <data name="ShopAdded" xml:space="preserve"><value>変更を保留しました。「保存」を押すと反映されます。</value></data>
+  <data name="ShopWeapons" xml:space="preserve"><value>武器</value></data>
+  <data name="ShopExplosives" xml:space="preserve"><value>グレネードと地雷</value></data>
+  <data name="ShopEquipment" xml:space="preserve"><value>装備</value></data>
+  <data name="ShopTransport" xml:space="preserve"><value>運搬・移動</value></data>
+  <data name="ShopSupplies" xml:space="preserve"><value>消耗品</value></data>
+  <data name="ShopUpgrades" xml:space="preserve"><value>アップグレード</value></data>
+  <data name="ShopNoResults" xml:space="preserve"><value>アイテムが見つかりません。</value></data>
+  <data name="CartCannon" xml:space="preserve"><value>C.A.R.T. キャノン</value></data>
+  <data name="CartLaser" xml:space="preserve"><value>C.A.R.T. レーザー</value></data>
+  <data name="PocketCart" xml:space="preserve"><value>ポケット C.A.R.T.</value></data>
+  <data name="RechargeDrone" xml:space="preserve"><value>充電ドローン</value></data>
+  <data name="IndestructibleDrone" xml:space="preserve"><value>無敵ドローン</value></data>
+  <data name="RollDrone" xml:space="preserve"><value>回転ドローン</value></data>
+  <data name="ZeroGravityDrone" xml:space="preserve"><value>無重力ドローン</value></data>
+  <data name="DuckBucket" xml:space="preserve"><value>アヒルバケツ</value></data>
+  <data name="ExtractionTracker" xml:space="preserve"><value>搬出地点トラッカー</value></data>
+  <data name="TapedGrenades" xml:space="preserve"><value>テープ留めグレネード</value></data>
+  <data name="ExplosiveGrenade" xml:space="preserve"><value>グレネード</value></data>
+  <data name="HumanGrenade" xml:space="preserve"><value>人間用グレネード</value></data>
+  <data name="ShockwaveGrenade" xml:space="preserve"><value>衝撃波グレネード</value></data>
+  <data name="StunGrenade" xml:space="preserve"><value>スタングレネード</value></data>
+  <data name="PhotonBlaster" xml:space="preserve"><value>フォトンブラスター</value></data>
+  <data name="HumanGun" xml:space="preserve"><value>人間用ピストル</value></data>
+  <data name="PulsePistol" xml:space="preserve"><value>パルスピストル</value></data>
+  <data name="Shotgun" xml:space="preserve"><value>ショットガン</value></data>
+  <data name="Boltzap" xml:space="preserve"><value>ボルトザップ</value></data>
+  <data name="TranqGun" xml:space="preserve"><value>麻酔銃</value></data>
+  <data name="LargeHealthPack" xml:space="preserve"><value>大型回復キット</value></data>
+  <data name="LeafBlower" xml:space="preserve"><value>リーフブロワー</value></data>
+  <data name="BaseballBat" xml:space="preserve"><value>野球バット</value></data>
+  <data name="FryingPan" xml:space="preserve"><value>フライパン</value></data>
+  <data name="InflatableHammer" xml:space="preserve"><value>空気入りハンマー</value></data>
+  <data name="Prodzap" xml:space="preserve"><value>プロッドザップ</value></data>
+  <data name="Sword" xml:space="preserve"><value>剣</value></data>
+  <data name="AdventureCable" xml:space="preserve"><value>人間用アドベンチャーケーブル</value></data>
+  <data name="ExplosiveMine" xml:space="preserve"><value>爆発地雷</value></data>
+  <data name="ShockwaveMine" xml:space="preserve"><value>衝撃波地雷</value></data>
+  <data name="Trapzap" xml:space="preserve"><value>トラップザップ</value></data>
+  <data name="ZeroGravityOrb" xml:space="preserve"><value>無重力オーブ</value></data>
+  <data name="PhaseBridge" xml:space="preserve"><value>フェーズブリッジ</value></data>
+  <data name="Defibro" xml:space="preserve"><value>デフィブロ</value></data>
+  <data name="RubberDuck" xml:space="preserve"><value>ゴムのアヒル</value></data>
+  <data name="RollStaff" xml:space="preserve"><value>回転の杖</value></data>
+  <data name="VoidStaff" xml:space="preserve"><value>虚無の杖</value></data>
+  <data name="ZeroGravityStaff" xml:space="preserve"><value>無重力の杖</value></data>
+  <data name="ValuableTracker" xml:space="preserve"><value>貴重品トラッカー</value></data>
+  <data name="Scout" xml:space="preserve"><value>スカウト</value></data>
+  <data name="Hauler" xml:space="preserve"><value>ホーラー</value></data>
+  <data name="Walkies" xml:space="preserve"><value>セミボット・トランシーバー</value></data>
+  <data name="RechargeOrb" xml:space="preserve"><value>充電オーブ</value></data>
+  <data name="CartCannonEffect" xml:space="preserve"><value>C.A.R.T. に取り付ける大砲。</value></data>
+  <data name="CartLaserEffect" xml:space="preserve"><value>C.A.R.T. からビームを発射する。</value></data>
+  <data name="MediumCartEffect" xml:space="preserve"><value>貴重品を運ぶためのカート。</value></data>
+  <data name="PocketCartEffect" xml:space="preserve"><value>インベントリに入る小型カート。</value></data>
+  <data name="RechargeDroneEffect" xml:space="preserve"><value>取り付けたアイテムを充電する。</value></data>
+  <data name="FeatherDroneEffect" xml:space="preserve"><value>取り付けた物を軽くする。</value></data>
+  <data name="IndestructibleDroneEffect" xml:space="preserve"><value>取り付けたアイテムを損傷から守る。</value></data>
+  <data name="RollDroneEffect" xml:space="preserve"><value>取り付けた対象を転がす。</value></data>
+  <data name="ZeroGravityDroneEffect" xml:space="preserve"><value>取り付けた対象を無重力にする。</value></data>
+  <data name="DuckBucketEffect" xml:space="preserve"><value>小型モンスターを捕まえる。</value></data>
+  <data name="ExtractionTrackerEffect" xml:space="preserve"><value>近くの搬出地点を探す。</value></data>
+  <data name="TapedGrenadesEffect" xml:space="preserve"><value>爆発でほかのグレネードを飛ばす。</value></data>
+  <data name="ExplosiveGrenadeEffect" xml:space="preserve"><value>投げて使う爆発物。</value></data>
+  <data name="HumanGrenadeEffect" xml:space="preserve"><value>隠しショップで手に入る爆発グレネード。</value></data>
+  <data name="ShockwaveGrenadeEffect" xml:space="preserve"><value>衝撃波で近くの対象を押し飛ばす。</value></data>
+  <data name="StunGrenadeEffect" xml:space="preserve"><value>近くの対象を気絶させる。</value></data>
+  <data name="HandgunEffect" xml:space="preserve"><value>一発ずつ撃つ携帯銃。</value></data>
+  <data name="PhotonBlasterEffect" xml:space="preserve"><value>ビームを発射する携帯武器。</value></data>
+  <data name="HumanGunEffect" xml:space="preserve"><value>不発になることがある隠しショップのリボルバー。</value></data>
+  <data name="PulsePistolEffect" xml:space="preserve"><value>衝撃波の弾で対象を吹き飛ばす。</value></data>
+  <data name="ShotgunEffect" xml:space="preserve"><value>複数の散弾を一度に発射する。</value></data>
+  <data name="BoltzapEffect" xml:space="preserve"><value>命中した対象を気絶させる遠距離武器。</value></data>
+  <data name="TranqGunEffect" xml:space="preserve"><value>麻酔ダーツで敵を気絶させる。</value></data>
+  <data name="LargeHealthPackEffect" xml:space="preserve"><value>体力を最大 100 回復する。</value></data>
+  <data name="MediumHealthPackEffect" xml:space="preserve"><value>体力を最大 50 回復する。</value></data>
+  <data name="SmallHealthPackEffect" xml:space="preserve"><value>体力を最大 25 回復する。</value></data>
+  <data name="LeafBlowerEffect" xml:space="preserve"><value>風を起こして物を押し飛ばす。</value></data>
+  <data name="BaseballBatEffect" xml:space="preserve"><value>敵を吹き飛ばす近接武器。</value></data>
+  <data name="FryingPanEffect" xml:space="preserve"><value>打撃用の近接武器。</value></data>
+  <data name="InflatableHammerEffect" xml:space="preserve"><value>打撃時に爆発することがある軽いハンマー。</value></data>
+  <data name="SledgeHammerEffect" xml:space="preserve"><value>近距離で使う重いハンマー。</value></data>
+  <data name="ProdzapEffect" xml:space="preserve"><value>近接攻撃で敵を気絶させる。</value></data>
+  <data name="SwordEffect" xml:space="preserve"><value>近接攻撃に使う刃物。</value></data>
+  <data name="AdventureCableEffect" xml:space="preserve"><value>むちのように振って対象を捕まえる。</value></data>
+  <data name="ExplosiveMineEffect" xml:space="preserve"><value>作動すると爆発する地雷。</value></data>
+  <data name="ShockwaveMineEffect" xml:space="preserve"><value>衝撃波を放つ地雷。</value></data>
+  <data name="TrapzapEffect" xml:space="preserve"><value>作動すると対象を気絶させる地雷。</value></data>
+  <data name="RechargeOrbEffect" xml:space="preserve"><value>効果範囲内のアイテムを充電する。</value></data>
+  <data name="ZeroGravityOrbEffect" xml:space="preserve"><value>無重力の範囲を作る。</value></data>
+  <data name="PhaseBridgeEffect" xml:space="preserve"><value>隙間を渡るために伸縮式の橋を展開する。</value></data>
+  <data name="PowerCrystalEffect" xml:space="preserve"><value>トラックの充電ステーションの残量を 17 ポイント増やす（上限 100%）。</value></data>
+  <data name="DefibroEffect" xml:space="preserve"><value>セミボットを蘇生できる。</value></data>
+  <data name="RubberDuckEffect" xml:space="preserve"><value>跳ね返って爆発することがある投てきアイテム。</value></data>
+  <data name="RollStaffEffect" xml:space="preserve"><value>対象を転がす弾を発射する。</value></data>
+  <data name="VoidStaffEffect" xml:space="preserve"><value>着弾地点に引力を発生させる。</value></data>
+  <data name="ZeroGravityStaffEffect" xml:space="preserve"><value>対象を無重力にする。</value></data>
+  <data name="ValuableTrackerEffect" xml:space="preserve"><value>近くの貴重品を探知する。</value></data>
+  <data name="ScoutEffect" xml:space="preserve"><value>移動用の小型車両。</value></data>
+  <data name="HaulerEffect" xml:space="preserve"><value>小物の積載スペースがある車両。</value></data>
+  <data name="WalkiesEffect" xml:space="preserve"><value>離れた仲間と連絡できる無線機のセット。</value></data>
+  <data name="AutoBackups" xml:space="preserve"><value>自動バックアップ</value></data>
+  <data name="AutoBackupActive" xml:space="preserve"><value>自動バックアップ有効</value></data>
+  <data name="AutoBackupDelayed" xml:space="preserve"><value>自動バックアップ待機中</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>このアプリが開いている間、各セーブの最新の読み込み可能な版を保存します。</value></data>
+  <data name="AutoBackupDelayedHint" xml:space="preserve"><value>コピーできなかったセーブがあります。前回のバックアップを保持し、再試行します。</value></data>
+  <data name="LaunchGame" xml:space="preserve"><value>R.E.P.O. をプレイ</value></data>
+  <data name="LaunchGameFailed" xml:space="preserve"><value>R.E.P.O. を起動できませんでした。Steam がインストールされているか確認してください。</value></data>
+  <data name="DeleteSave" xml:space="preserve"><value>削除…</value></data>
+  <data name="ConfirmDeleteSave" xml:space="preserve"><value>「{0}」を完全に削除しますか？&#10;{1} · {2}</value></data>
+  <data name="DeleteGameCopies" xml:space="preserve"><value>このスロットに対して R.E.P.O. が作成した内部復旧用コピーも削除されます。</value></data>
+  <data name="SaveDeleted" xml:space="preserve"><value>ファイルを削除しました。</value></data>
+  <data name="About" xml:space="preserve"><value>バージョン情報…</value></data>
+  <data name="AboutVersion" xml:space="preserve"><value>RepoSaveManagerNET バージョン {0}</value></data>
+  <data name="AboutAuthor" xml:space="preserve"><value>作成者: {0}。</value></data>
+  <data name="AboutGame" xml:space="preserve"><value>R.E.P.O. は開発元・発売元の semiwork に帰属します。このツールは独立したもので、semiwork とは提携していません。</value></data>
+  <data name="AboutFugue" xml:space="preserve"><value>Fugue Icons の作者は Yusuke Kamiyamane です。Creative Commons Attribution 3.0 Unported ライセンス。</value></data>
+  <data name="AboutLicense" xml:space="preserve"><value>アプリのライセンス: GNU General Public License バージョン 2。</value></data>
+  <data name="AboutClose" xml:space="preserve"><value>閉じる</value></data>
+</root>

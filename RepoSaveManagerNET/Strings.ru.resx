@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>R.E.P.O. — Менеджер сохранений</value></data>
+  <data name="Open" xml:space="preserve"><value>Открыть файл…</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Обновить</value></data>
+  <data name="Edit" xml:space="preserve"><value>Изменить…</value></data>
+  <data name="Backup" xml:space="preserve"><value>Создать копию</value></data>
+  <data name="Restore" xml:space="preserve"><value>Восстановить…</value></data>
+  <data name="Language" xml:space="preserve"><value>Язык</value></data>
+  <data name="Slot" xml:space="preserve"><value>Сохранение</value></data>
+  <data name="Team" xml:space="preserve"><value>Команда</value></data>
+  <data name="Level" xml:space="preserve"><value>Уровень</value></data>
+  <data name="Money" xml:space="preserve"><value>Деньги</value></data>
+  <data name="Players" xml:space="preserve"><value>Игроки</value></data>
+  <data name="Date" xml:space="preserve"><value>Дата и время</value></data>
+  <data name="Status" xml:space="preserve"><value>Статус</value></data>
+  <data name="GameSaves" xml:space="preserve"><value>Сохранения игры</value></data>
+  <data name="Backups" xml:space="preserve"><value>Резервные копии</value></data>
+  <data name="Empty" xml:space="preserve"><value>Сохранения не найдены. Нажмите «Открыть файл», чтобы выбрать файл ES3.</value></data>
+  <data name="Counts" xml:space="preserve"><value>Сохранения: {0} · Копии: {1}</value></data>
+  <data name="Available" xml:space="preserve"><value>Доступно</value></data>
+  <data name="ReadError" xml:space="preserve"><value>Ошибка чтения</value></data>
+  <data name="OpenTitle" xml:space="preserve"><value>Открыть сохранение R.E.P.O.</value></data>
+  <data name="SaveFilter" xml:space="preserve"><value>Сохранения R.E.P.O.</value></data>
+  <data name="Saved" xml:space="preserve"><value>Изменения сохранены.</value></data>
+  <data name="BackedUp" xml:space="preserve"><value>Резервная копия создана.</value></data>
+  <data name="ConfirmRestore" xml:space="preserve"><value>Восстановить {0}? Если текущее сохранение существует, будет создана его копия.</value></data>
+  <data name="Restored" xml:space="preserve"><value>Сохранение восстановлено.</value></data>
+  <data name="EditorTitle" xml:space="preserve"><value>Редактирование сохранения — {0}</value></data>
+  <data name="EditValue" xml:space="preserve"><value>Изменить значение</value></data>
+  <data name="Save" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="Search" xml:space="preserve"><value>Поиск поля или значения</value></data>
+  <data name="Field" xml:space="preserve"><value>Поле</value></data>
+  <data name="Value" xml:space="preserve"><value>Значение</value></data>
+  <data name="Type" xml:space="preserve"><value>Тип</value></data>
+  <data name="String" xml:space="preserve"><value>Текст</value></data>
+  <data name="Number" xml:space="preserve"><value>Число</value></data>
+  <data name="Boolean" xml:space="preserve"><value>Логический</value></data>
+  <data name="Null" xml:space="preserve"><value>Пустое значение</value></data>
+  <data name="NullError" xml:space="preserve"><value>Значение равно null, и в файле не указан тип этого поля.</value></data>
+  <data name="OK" xml:space="preserve"><value>OK</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="InvalidNumber" xml:space="preserve"><value>Введите допустимое число. Используйте точку как десятичный разделитель.</value></data>
+  <data name="InvalidBoolean" xml:space="preserve"><value>Введите true или false.</value></data>
+  <data name="Discard" xml:space="preserve"><value>Закрыть без сохранения изменений?</value></data>
+  <data name="InvalidSlot" xml:space="preserve"><value>Имя файла не соответствует слоту сохранения R.E.P.O.</value></data>
+  <data name="InvalidES3" xml:space="preserve"><value>Файл не соответствует зашифрованному формату ES3.</value></data>
+  <data name="InvalidSave" xml:space="preserve"><value>В файле нет сохранения R.E.P.O.</value></data>
+  <data name="SaveChanged" xml:space="preserve"><value>Файл сохранения изменился на диске. Откройте его заново перед редактированием.</value></data>
+  <data name="GameplayFields" xml:space="preserve"><value>Игровой процесс</value></data>
+  <data name="InformationFields" xml:space="preserve"><value>Только для справки</value></data>
+  <data name="TechnicalFields" xml:space="preserve"><value>Технические и неизвестные данные</value></data>
+  <data name="Description" xml:space="preserve"><value>Описание</value></data>
+  <data name="UnknownDescription" xml:space="preserve"><value>Недокументированное поле этой версии или мода.</value></data>
+  <data name="TeamRenamed" xml:space="preserve"><value>Название команды изменено</value></data>
+  <data name="TeamDesc" xml:space="preserve"><value>Отображаемое название команды.</value></data>
+  <data name="TeamRenamedDesc" xml:space="preserve"><value>Указывает, менялось ли название команды.</value></data>
+  <data name="SaveDate" xml:space="preserve"><value>Дата сохранения</value></data>
+  <data name="SaveDateDesc" xml:space="preserve"><value>Дата, записанная в сохранении.</value></data>
+  <data name="PlayTime" xml:space="preserve"><value>Время игры</value></data>
+  <data name="PlayTimeDesc" xml:space="preserve"><value>Общее время игры в секундах.</value></data>
+  <data name="SaveVersion" xml:space="preserve"><value>Версия формата сохранения</value></data>
+  <data name="SaveVersionDesc" xml:space="preserve"><value>Версия формата, записанная игрой.</value></data>
+  <data name="PlayerName" xml:space="preserve"><value>Имя игрока</value></data>
+  <data name="PlayerNameDesc" xml:space="preserve"><value>Имя, записанное для этого идентификатора игрока.</value></data>
+  <data name="CurrentLevel" xml:space="preserve"><value>Уровень забега</value></data>
+  <data name="CurrentLevelDesc" xml:space="preserve"><value>Сохранённый индекс уровня в забеге.</value></data>
+  <data name="MoneyDesc" xml:space="preserve"><value>Доступный для покупок баланс в тысячах.</value></data>
+  <data name="Lives" xml:space="preserve"><value>Оставшиеся жизни</value></data>
+  <data name="LivesDesc" xml:space="preserve"><value>Число жизней, оставшихся у команды в забеге.</value></data>
+  <data name="Crystals" xml:space="preserve"><value>Кристаллы зарядной станции</value></data>
+  <data name="CrystalsDesc" xml:space="preserve"><value>Число кристаллов, записанное для зарядной станции грузовика.</value></data>
+  <data name="TruckCharge" xml:space="preserve"><value>Заряд станции</value></data>
+  <data name="TruckChargeDesc" xml:space="preserve"><value>Оставшаяся энергия зарядной станции грузовика в процентах.</value></data>
+  <data name="Haul" xml:space="preserve"><value>Общая добыча</value></data>
+  <data name="HaulDesc" xml:space="preserve"><value>Суммарная стоимость добычи, записанная за забег.</value></data>
+  <data name="Checkpoint" xml:space="preserve"><value>Контрольная точка сохранения</value></data>
+  <data name="CheckpointDesc" xml:space="preserve"><value>Внутренний маркер контрольной точки забега.</value></data>
+  <data name="CurrentHealth" xml:space="preserve"><value>Текущее здоровье</value></data>
+  <data name="CurrentHealthDesc" xml:space="preserve"><value>Текущие очки здоровья игрока.</value></data>
+  <data name="Purchased" xml:space="preserve"><value>Куплено единиц</value></data>
+  <data name="PurchasedDesc" xml:space="preserve"><value>Количество, по которому игра восстанавливает предмет в грузовике.</value></data>
+  <data name="PurchasedTotal" xml:space="preserve"><value>Всего покупок</value></data>
+  <data name="PurchasedTotalDesc" xml:space="preserve"><value>Накопленный счётчик покупок этого предмета.</value></data>
+  <data name="UpgradePurchases" xml:space="preserve"><value>Покупки улучшений</value></data>
+  <data name="UpgradePurchasesDesc" xml:space="preserve"><value>Счётчик покупок этого улучшения за забег.</value></data>
+  <data name="ItemBattery" xml:space="preserve"><value>Батарея предмета</value></data>
+  <data name="ItemBatteryDesc" xml:space="preserve"><value>Сохранённый заряд батареи этого экземпляра предмета.</value></data>
+  <data name="ItemId" xml:space="preserve"><value>Запись предмета</value></data>
+  <data name="ItemIdDesc" xml:space="preserve"><value>Внутреннее значение, записанное игрой для этого экземпляра предмета.</value></data>
+  <data name="CopyNumber" xml:space="preserve"><value>{0} (экз. {1})</value></data>
+  <data name="QualifiedField" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="HealthUpgrade" xml:space="preserve"><value>Улучшение максимального здоровья</value></data>
+  <data name="StaminaUpgrade" xml:space="preserve"><value>Улучшение выносливости</value></data>
+  <data name="SpeedUpgrade" xml:space="preserve"><value>Улучшение скорости бега</value></data>
+  <data name="StrengthUpgrade" xml:space="preserve"><value>Улучшение силы захвата</value></data>
+  <data name="RangeUpgrade" xml:space="preserve"><value>Улучшение дальности захвата</value></data>
+  <data name="CrouchUpgrade" xml:space="preserve"><value>Улучшение отдыха на корточках</value></data>
+  <data name="ExtraJumpUpgrade" xml:space="preserve"><value>Улучшение дополнительного прыжка</value></data>
+  <data name="LaunchUpgrade" xml:space="preserve"><value>Улучшение рывка кувырком</value></data>
+  <data name="ClimbUpgrade" xml:space="preserve"><value>Улучшение подъёма кувырком</value></data>
+  <data name="WingsUpgrade" xml:space="preserve"><value>Улучшение крыльев при кувырке</value></data>
+  <data name="MapUpgrade" xml:space="preserve"><value>Улучшение отображения игроков на карте</value></data>
+  <data name="HeadUpgrade" xml:space="preserve"><value>Улучшение батареи головы после смерти</value></data>
+  <data name="ThrowUpgrade" xml:space="preserve"><value>Улучшение броска</value></data>
+  <data name="MediumCart" xml:space="preserve"><value>Средняя тележка</value></data>
+  <data name="SledgeHammer" xml:space="preserve"><value>Кувалда</value></data>
+  <data name="Handgun" xml:space="preserve"><value>Пистолет</value></data>
+  <data name="FeatherDrone" xml:space="preserve"><value>Дрон «Перо»</value></data>
+  <data name="MediumHealthPack" xml:space="preserve"><value>Средняя аптечка</value></data>
+  <data name="SmallHealthPack" xml:space="preserve"><value>Малая аптечка</value></data>
+  <data name="PowerCrystal" xml:space="preserve"><value>Энергетический кристалл</value></data>
+  <data name="HealthUpgradeDesc" xml:space="preserve"><value>Повышает максимальное здоровье игрока.</value></data>
+  <data name="StaminaUpgradeDesc" xml:space="preserve"><value>Увеличивает запас выносливости для бега.</value></data>
+  <data name="SpeedUpgradeDesc" xml:space="preserve"><value>Повышает скорость бега.</value></data>
+  <data name="StrengthUpgradeDesc" xml:space="preserve"><value>Повышает силу захвата предметов.</value></data>
+  <data name="RangeUpgradeDesc" xml:space="preserve"><value>Позволяет захватывать предметы с большего расстояния.</value></data>
+  <data name="CrouchUpgradeDesc" xml:space="preserve"><value>Улучшает восстановление выносливости при отдыхе на корточках.</value></data>
+  <data name="ExtraJumpUpgradeDesc" xml:space="preserve"><value>Добавляет прыжки в воздухе.</value></data>
+  <data name="LaunchUpgradeDesc" xml:space="preserve"><value>Усиливает рывок при кувырке.</value></data>
+  <data name="ClimbUpgradeDesc" xml:space="preserve"><value>Улучшает способность взбираться при кувырке.</value></data>
+  <data name="WingsUpgradeDesc" xml:space="preserve"><value>Улучшает крылья, используемые при кувырке.</value></data>
+  <data name="MapUpgradeDesc" xml:space="preserve"><value>Улучшает отображение информации об игроках на карте.</value></data>
+  <data name="HeadUpgradeDesc" xml:space="preserve"><value>Улучшает батарею головы после смерти.</value></data>
+  <data name="ThrowUpgradeDesc" xml:space="preserve"><value>Улучшает способность бросать предметы.</value></data>
+  <data name="FieldsTab" xml:space="preserve"><value>Поля</value></data>
+  <data name="ShopTab" xml:space="preserve"><value>Предметы магазина</value></data>
+  <data name="ShopSearch" xml:space="preserve"><value>Поиск предметов</value></data>
+  <data name="ShopItem" xml:space="preserve"><value>Предмет</value></data>
+  <data name="ShopQuantity" xml:space="preserve"><value>В сохранении</value></data>
+  <data name="ShopAdd" xml:space="preserve"><value>Добавить</value></data>
+  <data name="ShopUnits" xml:space="preserve"><value>Количество для добавления</value></data>
+  <data name="ShopPending" xml:space="preserve"><value>Нажмите «Сохранить», чтобы применить изменения к файлу сохранения.</value></data>
+  <data name="ShopUnsupported" xml:space="preserve"><value>Каталог предназначен для R.E.P.O. {0}. Для добавления предметов установите эту версию в Steam.</value></data>
+  <data name="ShopIncompatible" xml:space="preserve"><value>Индексы предметов в сохранении не совпадают с каталогом.</value></data>
+  <data name="ShopBadData" xml:space="preserve"><value>В сохранении есть несовместимые данные для этого предмета.</value></data>
+  <data name="ShopAtLimit" xml:space="preserve"><value>Для этого предмета достигнут лимит.</value></data>
+  <data name="ShopAdded" xml:space="preserve"><value>Добавлено в ожидающие изменения. Нажмите «Сохранить», чтобы применить их.</value></data>
+  <data name="ShopWeapons" xml:space="preserve"><value>Оружие</value></data>
+  <data name="ShopExplosives" xml:space="preserve"><value>Гранаты и мины</value></data>
+  <data name="ShopEquipment" xml:space="preserve"><value>Снаряжение</value></data>
+  <data name="ShopTransport" xml:space="preserve"><value>Транспорт</value></data>
+  <data name="ShopSupplies" xml:space="preserve"><value>Расходники</value></data>
+  <data name="ShopUpgrades" xml:space="preserve"><value>Улучшения</value></data>
+  <data name="ShopNoResults" xml:space="preserve"><value>Предметы не найдены.</value></data>
+  <data name="CartCannon" xml:space="preserve"><value>Пушка C.A.R.T.</value></data>
+  <data name="CartLaser" xml:space="preserve"><value>Лазер C.A.R.T.</value></data>
+  <data name="PocketCart" xml:space="preserve"><value>Карманная C.A.R.T.</value></data>
+  <data name="RechargeDrone" xml:space="preserve"><value>Дрон-подзарядчик</value></data>
+  <data name="IndestructibleDrone" xml:space="preserve"><value>Дрон неуязвимости</value></data>
+  <data name="RollDrone" xml:space="preserve"><value>Дрон вращения</value></data>
+  <data name="ZeroGravityDrone" xml:space="preserve"><value>Дрон невесомости</value></data>
+  <data name="DuckBucket" xml:space="preserve"><value>Ведро для утки</value></data>
+  <data name="ExtractionTracker" xml:space="preserve"><value>Детектор точек эвакуации</value></data>
+  <data name="TapedGrenades" xml:space="preserve"><value>Связка гранат</value></data>
+  <data name="ExplosiveGrenade" xml:space="preserve"><value>Осколочная граната</value></data>
+  <data name="HumanGrenade" xml:space="preserve"><value>Человеческая граната</value></data>
+  <data name="ShockwaveGrenade" xml:space="preserve"><value>Граната ударной волны</value></data>
+  <data name="StunGrenade" xml:space="preserve"><value>Оглушающая граната</value></data>
+  <data name="PhotonBlaster" xml:space="preserve"><value>Фотонный бластер</value></data>
+  <data name="HumanGun" xml:space="preserve"><value>Человеческий пистолет</value></data>
+  <data name="PulsePistol" xml:space="preserve"><value>Импульсный пистолет</value></data>
+  <data name="Shotgun" xml:space="preserve"><value>Дробовик</value></data>
+  <data name="Boltzap" xml:space="preserve"><value>Болтзап</value></data>
+  <data name="TranqGun" xml:space="preserve"><value>Пистолет с транквилизатором</value></data>
+  <data name="LargeHealthPack" xml:space="preserve"><value>Большая аптечка</value></data>
+  <data name="LeafBlower" xml:space="preserve"><value>Воздуходувка</value></data>
+  <data name="BaseballBat" xml:space="preserve"><value>Бейсбольная бита</value></data>
+  <data name="FryingPan" xml:space="preserve"><value>Сковорода</value></data>
+  <data name="InflatableHammer" xml:space="preserve"><value>Надувной молоток</value></data>
+  <data name="Prodzap" xml:space="preserve"><value>Продзап</value></data>
+  <data name="Sword" xml:space="preserve"><value>Меч</value></data>
+  <data name="AdventureCable" xml:space="preserve"><value>Человеческий трос</value></data>
+  <data name="ExplosiveMine" xml:space="preserve"><value>Взрывная мина</value></data>
+  <data name="ShockwaveMine" xml:space="preserve"><value>Мина ударной волны</value></data>
+  <data name="Trapzap" xml:space="preserve"><value>Трапзап</value></data>
+  <data name="ZeroGravityOrb" xml:space="preserve"><value>Сфера невесомости</value></data>
+  <data name="PhaseBridge" xml:space="preserve"><value>Фазовый мост</value></data>
+  <data name="Defibro" xml:space="preserve"><value>Дефибро</value></data>
+  <data name="RubberDuck" xml:space="preserve"><value>Резиновая утка</value></data>
+  <data name="RollStaff" xml:space="preserve"><value>Посох вращения</value></data>
+  <data name="VoidStaff" xml:space="preserve"><value>Посох пустоты</value></data>
+  <data name="ZeroGravityStaff" xml:space="preserve"><value>Посох невесомости</value></data>
+  <data name="ValuableTracker" xml:space="preserve"><value>Детектор ценностей</value></data>
+  <data name="Scout" xml:space="preserve"><value>Скаут</value></data>
+  <data name="Hauler" xml:space="preserve"><value>Тягач</value></data>
+  <data name="Walkies" xml:space="preserve"><value>Рации семиботов</value></data>
+  <data name="RechargeOrb" xml:space="preserve"><value>Сфера подзарядки</value></data>
+  <data name="CartCannonEffect" xml:space="preserve"><value>Пушка для установки на C.A.R.T.</value></data>
+  <data name="CartLaserEffect" xml:space="preserve"><value>Стреляет лучом с C.A.R.T.</value></data>
+  <data name="MediumCartEffect" xml:space="preserve"><value>Тележка для перевозки ценностей.</value></data>
+  <data name="PocketCartEffect" xml:space="preserve"><value>Компактная тележка, помещающаяся в инвентарь.</value></data>
+  <data name="RechargeDroneEffect" xml:space="preserve"><value>Заряжает предмет, к которому крепится.</value></data>
+  <data name="FeatherDroneEffect" xml:space="preserve"><value>Облегчает предмет, к которому крепится.</value></data>
+  <data name="IndestructibleDroneEffect" xml:space="preserve"><value>Защищает прикреплённый предмет от повреждений.</value></data>
+  <data name="RollDroneEffect" xml:space="preserve"><value>Заставляет прикреплённую цель катиться.</value></data>
+  <data name="ZeroGravityDroneEffect" xml:space="preserve"><value>Лишает прикреплённую цель гравитации.</value></data>
+  <data name="DuckBucketEffect" xml:space="preserve"><value>Ловит мелких монстров.</value></data>
+  <data name="ExtractionTrackerEffect" xml:space="preserve"><value>Находит ближайшие точки эвакуации.</value></data>
+  <data name="TapedGrenadesEffect" xml:space="preserve"><value>Взрыв разбрасывает дополнительные гранаты.</value></data>
+  <data name="ExplosiveGrenadeEffect" xml:space="preserve"><value>Метательный взрывчатый заряд.</value></data>
+  <data name="HumanGrenadeEffect" xml:space="preserve"><value>Взрывная граната из тайного магазина.</value></data>
+  <data name="ShockwaveGrenadeEffect" xml:space="preserve"><value>Волна отталкивает ближайшие цели.</value></data>
+  <data name="StunGrenadeEffect" xml:space="preserve"><value>Оглушает ближайшие цели.</value></data>
+  <data name="HandgunEffect" xml:space="preserve"><value>Ручной пистолет, стреляющий одиночными выстрелами.</value></data>
+  <data name="PhotonBlasterEffect" xml:space="preserve"><value>Ручное оружие, стреляющее лучом.</value></data>
+  <data name="HumanGunEffect" xml:space="preserve"><value>Револьвер из тайного магазина, который может дать осечку.</value></data>
+  <data name="PulsePistolEffect" xml:space="preserve"><value>Отбрасывает цели выстрелом ударной волны.</value></data>
+  <data name="ShotgunEffect" xml:space="preserve"><value>Выпускает несколько дробин за один выстрел.</value></data>
+  <data name="BoltzapEffect" xml:space="preserve"><value>Оружие дальнего боя, оглушающее при попадании.</value></data>
+  <data name="TranqGunEffect" xml:space="preserve"><value>Оглушает врагов дротиком с транквилизатором.</value></data>
+  <data name="LargeHealthPackEffect" xml:space="preserve"><value>Восстанавливает до 100 очков здоровья.</value></data>
+  <data name="MediumHealthPackEffect" xml:space="preserve"><value>Восстанавливает до 50 очков здоровья.</value></data>
+  <data name="SmallHealthPackEffect" xml:space="preserve"><value>Восстанавливает до 25 очков здоровья.</value></data>
+  <data name="LeafBlowerEffect" xml:space="preserve"><value>Создаёт поток воздуха, отталкивающий предметы.</value></data>
+  <data name="BaseballBatEffect" xml:space="preserve"><value>Оружие ближнего боя, отбрасывающее врагов.</value></data>
+  <data name="FryingPanEffect" xml:space="preserve"><value>Ударное оружие ближнего боя.</value></data>
+  <data name="InflatableHammerEffect" xml:space="preserve"><value>Лёгкий молот, который может взорваться при ударе.</value></data>
+  <data name="SledgeHammerEffect" xml:space="preserve"><value>Тяжёлая кувалда для ударов вблизи.</value></data>
+  <data name="ProdzapEffect" xml:space="preserve"><value>Оглушает врагов ударом вблизи.</value></data>
+  <data name="SwordEffect" xml:space="preserve"><value>Клинок для атак в ближнем бою.</value></data>
+  <data name="AdventureCableEffect" xml:space="preserve"><value>Взмахивается как кнут и захватывает цель.</value></data>
+  <data name="ExplosiveMineEffect" xml:space="preserve"><value>Мина, взрывающаяся при срабатывании.</value></data>
+  <data name="ShockwaveMineEffect" xml:space="preserve"><value>Мина, выпускающая ударную волну.</value></data>
+  <data name="TrapzapEffect" xml:space="preserve"><value>Мина, оглушающая при срабатывании.</value></data>
+  <data name="RechargeOrbEffect" xml:space="preserve"><value>Заряжает предметы в зоне действия.</value></data>
+  <data name="ZeroGravityOrbEffect" xml:space="preserve"><value>Создаёт зону невесомости.</value></data>
+  <data name="PhaseBridgeEffect" xml:space="preserve"><value>Разворачивает выдвижной мост для перехода через разрывы.</value></data>
+  <data name="PowerCrystalEffect" xml:space="preserve"><value>Добавляет 17 процентных пунктов заряда станции грузовика, до 100%.</value></data>
+  <data name="DefibroEffect" xml:space="preserve"><value>Может оживить семибота.</value></data>
+  <data name="RubberDuckEffect" xml:space="preserve"><value>Метательный предмет, который отскакивает и может взорваться.</value></data>
+  <data name="RollStaffEffect" xml:space="preserve"><value>Выпускает снаряд, заставляющий цель катиться.</value></data>
+  <data name="VoidStaffEffect" xml:space="preserve"><value>Создаёт притяжение в точке попадания.</value></data>
+  <data name="ZeroGravityStaffEffect" xml:space="preserve"><value>Лишает цель гравитации.</value></data>
+  <data name="ValuableTrackerEffect" xml:space="preserve"><value>Обнаруживает ближайшие ценности.</value></data>
+  <data name="ScoutEffect" xml:space="preserve"><value>Компактное транспортное средство для передвижения.</value></data>
+  <data name="HaulerEffect" xml:space="preserve"><value>Транспорт с местом для небольших предметов.</value></data>
+  <data name="WalkiesEffect" xml:space="preserve"><value>Пара раций для связи на расстоянии.</value></data>
+  <data name="AutoBackups" xml:space="preserve"><value>Автоматические копии</value></data>
+  <data name="AutoBackupActive" xml:space="preserve"><value>Автосохранение копий включено</value></data>
+  <data name="AutoBackupDelayed" xml:space="preserve"><value>Автокопирование ожидает</value></data>
+  <data name="AutoBackupHint" xml:space="preserve"><value>Пока менеджер открыт, сохраняется последняя читаемая версия каждого сохранения.</value></data>
+  <data name="AutoBackupDelayedHint" xml:space="preserve"><value>Не удалось скопировать одно из сохранений. Предыдущая копия сохранена, попытка будет повторена.</value></data>
+  <data name="LaunchGame" xml:space="preserve"><value>Играть в R.E.P.O.</value></data>
+  <data name="LaunchGameFailed" xml:space="preserve"><value>Не удалось запустить R.E.P.O. Убедитесь, что Steam установлен.</value></data>
+  <data name="DeleteSave" xml:space="preserve"><value>Удалить…</value></data>
+  <data name="ConfirmDeleteSave" xml:space="preserve"><value>Удалить «{0}» без возможности отмены?&#10;{1} · {2}</value></data>
+  <data name="DeleteGameCopies" xml:space="preserve"><value>Внутренние копии восстановления R.E.P.O. для этого слота тоже будут удалены.</value></data>
+  <data name="SaveDeleted" xml:space="preserve"><value>Файл удалён.</value></data>
+  <data name="About" xml:space="preserve"><value>О программе…</value></data>
+  <data name="AboutVersion" xml:space="preserve"><value>RepoSaveManagerNET · Версия {0}</value></data>
+  <data name="AboutAuthor" xml:space="preserve"><value>Автор: {0}.</value></data>
+  <data name="AboutGame" xml:space="preserve"><value>Права на R.E.P.O. принадлежат разработчику и издателю semiwork. Это независимый инструмент, не связанный с semiwork.</value></data>
+  <data name="AboutFugue" xml:space="preserve"><value>Иконки Fugue созданы Юсукэ Камияманэ (Yusuke Kamiyamane). Лицензия Creative Commons Attribution 3.0 Unported.</value></data>
+  <data name="AboutLicense" xml:space="preserve"><value>Лицензия программы: GNU General Public License версии 2.</value></data>
+  <data name="AboutClose" xml:space="preserve"><value>Закрыть</value></data>
+</root>
