@@ -23,7 +23,6 @@ internal sealed class AutoBackupMonitor : IDisposable
     private readonly string gameFolder;
     private readonly string backupFolder;
     private readonly Channel<bool> changes = Channel.CreateBounded<bool>(1);
-    private readonly object snapshotGate = new();
     private readonly Dictionary<string, (FileStamp Source, FileStamp? Backup)> captured = new(StringComparer.OrdinalIgnoreCase);
     private readonly CancellationTokenSource stop = new();
     private readonly Task worker;
@@ -72,8 +71,11 @@ internal sealed class AutoBackupMonitor : IDisposable
                         cancellation.ThrowIfCancellationRequested();
                         try
                         {
-                            lock (snapshotGate)
+                            lock (SaveFiles.AutomaticBackupAccess)
+                            {
+                                cancellation.ThrowIfCancellationRequested();
                                 changed |= Capture(path, notified);
+                            }
                         }
                         catch (Exception error) when (error is FileNotFoundException or DirectoryNotFoundException)
                         {
@@ -118,33 +120,6 @@ internal sealed class AutoBackupMonitor : IDisposable
         }
     }
 
-    /// <summary>
-    /// Removes an automatic snapshot. Deleting the latest also suppresses recapture of that revision.
-    /// </summary>
-    public void DeleteSnapshot(string path)
-    {
-        string expected = SaveFiles.SlotPath(backupFolder, Path.GetFileName(path), SaveFiles.IsNested(path));
-        if (!SaveFiles.IsSlot(path))
-            throw new InvalidDataException(UiLanguage.T("InvalidSlot"));
-
-        lock (snapshotGate)
-        {
-            if (!string.Equals(path, expected, StringComparison.OrdinalIgnoreCase))
-            {
-                if (!SaveFiles.AutomaticHistory(backupFolder, Path.GetFileName(path))
-                    .Contains(path, StringComparer.OrdinalIgnoreCase))
-                    throw new InvalidDataException(UiLanguage.T("InvalidSlot"));
-
-                SaveFiles.DeleteHistoricalBackup(path);
-                return;
-            }
-
-            byte[] snapshot = SaveFiles.ReadShared(path, out _);
-            SaveFiles.WriteAtomically(DeletedRevisionPath(path), SHA256.HashData(snapshot));
-            File.Delete(path);
-        }
-    }
-
     private bool Capture(string path, bool notified)
     {
         string destination = SaveFiles.SlotPath(backupFolder, Path.GetFileName(path), SaveFiles.IsNested(path));
@@ -169,7 +144,7 @@ internal sealed class AutoBackupMonitor : IDisposable
         }
         else
         {
-            string marker = DeletedRevisionPath(destination);
+            string marker = SaveFiles.DeletedRevisionPath(destination);
             if (File.Exists(marker) && File.ReadAllBytes(marker).AsSpan().SequenceEqual(SHA256.HashData(data)))
             {
                 captured[path] = (source, null);
@@ -183,7 +158,7 @@ internal sealed class AutoBackupMonitor : IDisposable
             Archive(destination, previous, previousTimeUtc);
 
         SaveFiles.WriteAtomically(destination, data, lastWriteTimeUtc: lastWriteTimeUtc);
-        File.Delete(DeletedRevisionPath(destination));
+        File.Delete(SaveFiles.DeletedRevisionPath(destination));
         captured[path] = (source, source);
         return true;
     }
@@ -204,8 +179,6 @@ internal sealed class AutoBackupMonitor : IDisposable
             .Skip(PreviousRevisionsToKeep - 1))
             SaveFiles.DeleteHistoricalBackup(expired);
     }
-
-    private static string DeletedRevisionPath(string path) => Path.ChangeExtension(path, ".deleted");
 
     private FileSystemWatcher? TryWatch()
     {
@@ -248,6 +221,15 @@ internal sealed class AutoBackupMonitor : IDisposable
     }
 
     private static bool IsSavePath(string path) => SaveFiles.IsSlot(path) || SaveFiles.IsSlot(path + ".es3");
+
+    /// <summary>
+    /// Cancels monitoring and waits for the worker to finish any in-flight snapshot and release the watcher.
+    /// </summary>
+    public Task StopAsync()
+    {
+        Dispose();
+        return worker;
+    }
 
     public void Dispose()
     {

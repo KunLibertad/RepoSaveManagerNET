@@ -256,4 +256,24 @@
   <data name="AboutFugue" xml:space="preserve"><value>Iconos Fugue de Yusuke Kamiyamane. Licencia Creative Commons Attribution 3.0 Unported.</value></data>
   <data name="AboutLicense" xml:space="preserve"><value>Licencia del programa: GNU General Public License, versión 2.</value></data>
   <data name="AboutClose" xml:space="preserve"><value>Cerrar</value></data>
+  <data name="EditAlias" xml:space="preserve"><value>Alias…</value></data>
+  <data name="AliasHint" xml:space="preserve"><value>Usa el mismo alias en la partida y sus respaldos. Deja el campo vacío para quitarlo.</value></data>
+  <data name="LiveEdit" xml:space="preserve"><value>Live Edit</value></data>
+  <data name="LiveField" xml:space="preserve"><value>Estadística</value></data>
+  <data name="LiveTarget" xml:space="preserve"><value>Jugador u objeto</value></data>
+  <data name="LiveValue" xml:space="preserve"><value>Valor en vivo</value></data>
+  <data name="LiveApply" xml:space="preserve"><value>Aplicar</value></data>
+  <data name="LiveOffline" xml:space="preserve"><value>Inicia R.E.P.O. con el complemento Live Edit de BepInEx.</value></data>
+  <data name="LiveConnected" xml:space="preserve"><value>Partida activa · {0}</value></data>
+  <data name="LiveApplied" xml:space="preserve"><value>Cambio aplicado · {0}</value></data>
+  <data name="LiveHostOnly" xml:space="preserve"><value>Live Edit requiere una partida individual o ser el anfitrión de una sala privada.</value></data>
+  <data name="LiveNoRun" xml:space="preserve"><value>Entra en un nivel o en la tienda y espera a que termine la carga.</value></data>
+  <data name="LiveMultiple" xml:space="preserve"><value>Cierra las otras instancias de R.E.P.O. con Live Edit antes de continuar.</value></data>
+  <data name="LiveStale" xml:space="preserve"><value>El nivel o el valor disponible cambió. Actualiza y vuelve a seleccionar.</value></data>
+  <data name="LiveUnknownResult" xml:space="preserve"><value>El juego dejó de responder. Actualiza para comprobar si se aplicó el cambio.</value></data>
+  <data name="LiveError" xml:space="preserve"><value>Error de comunicación. Verifica que el complemento Live Edit sea compatible con el juego y el administrador.</value></data>
+  <data name="LiveActiveRun" xml:space="preserve"><value>Sesión actual</value></data>
+  <data name="AutoBackupOff" xml:space="preserve"><value>Respaldo automático desactivado</value></data>
+  <data name="AutoBackupToggle" xml:space="preserve"><value>Activar respaldo automático</value></data>
+  <data name="AutoBackupOffHint" xml:space="preserve"><value>Activa el monitor desde este menú para crear respaldos mientras el administrador esté abierto.</value></data>
 </root>

@@ -256,4 +256,24 @@
   <data name="AboutFugue" xml:space="preserve"><value>Fugue Icons の作者は Yusuke Kamiyamane です。Creative Commons Attribution 3.0 Unported ライセンス。</value></data>
   <data name="AboutLicense" xml:space="preserve"><value>アプリのライセンス: GNU General Public License バージョン 2。</value></data>
   <data name="AboutClose" xml:space="preserve"><value>閉じる</value></data>
+  <data name="EditAlias" xml:space="preserve"><value>別名…</value></data>
+  <data name="AliasHint" xml:space="preserve"><value>セーブとバックアップには同じ別名が表示されます。削除するには空欄にしてください。</value></data>
+  <data name="LiveEdit" xml:space="preserve"><value>Live Edit</value></data>
+  <data name="LiveField" xml:space="preserve"><value>項目</value></data>
+  <data name="LiveTarget" xml:space="preserve"><value>プレイヤーまたはアイテム</value></data>
+  <data name="LiveValue" xml:space="preserve"><value>現在の値</value></data>
+  <data name="LiveApply" xml:space="preserve"><value>適用</value></data>
+  <data name="LiveOffline" xml:space="preserve"><value>BepInEx の Live Edit プラグインを使って R.E.P.O. を起動してください。</value></data>
+  <data name="LiveConnected" xml:space="preserve"><value>プレイ中 · {0}</value></data>
+  <data name="LiveApplied" xml:space="preserve"><value>変更を適用しました · {0}</value></data>
+  <data name="LiveHostOnly" xml:space="preserve"><value>Live Edit はシングルプレイか、プライベートロビーのホストで使用できます。</value></data>
+  <data name="LiveNoRun" xml:space="preserve"><value>レベルまたはショップに入り、読み込みが終わるまで待ってください。</value></data>
+  <data name="LiveMultiple" xml:space="preserve"><value>Live Edit を使用中の他の R.E.P.O. を終了してください。</value></data>
+  <data name="LiveStale" xml:space="preserve"><value>レベルまたは変更可能な値が変わりました。更新して選び直してください。</value></data>
+  <data name="LiveUnknownResult" xml:space="preserve"><value>ゲームから応答がありません。更新して変更が適用されたか確認してください。</value></data>
+  <data name="LiveError" xml:space="preserve"><value>接続エラー。プラグインとゲームおよび管理アプリの互換性を確認してください。</value></data>
+  <data name="LiveActiveRun" xml:space="preserve"><value>現在のセッション</value></data>
+  <data name="AutoBackupOff" xml:space="preserve"><value>自動バックアップ無効</value></data>
+  <data name="AutoBackupToggle" xml:space="preserve"><value>自動バックアップを有効にする</value></data>
+  <data name="AutoBackupOffHint" xml:space="preserve"><value>このメニューで有効にすると、管理アプリが開いている間にバックアップが作成されます。</value></data>
 </root>

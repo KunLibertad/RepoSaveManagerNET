@@ -81,7 +81,7 @@ internal sealed record SaveFieldDisplay(string Name, string Description, SaveFie
     private static string ItemName(string key) =>
         ShopCatalog.Find(key)?.Name ?? (key.StartsWith("Item ", StringComparison.Ordinal) ? key[5..] : key);
 
-    private static string ItemCopyName(string key)
+    internal static string ItemCopyName(string key)
     {
         int separator = key.LastIndexOf('/');
         return separator > 0 && int.TryParse(key.AsSpan(separator + 1), out int copy)

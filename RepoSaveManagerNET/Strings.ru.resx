@@ -256,4 +256,24 @@
   <data name="AboutFugue" xml:space="preserve"><value>Иконки Fugue созданы Юсукэ Камияманэ (Yusuke Kamiyamane). Лицензия Creative Commons Attribution 3.0 Unported.</value></data>
   <data name="AboutLicense" xml:space="preserve"><value>Лицензия программы: GNU General Public License версии 2.</value></data>
   <data name="AboutClose" xml:space="preserve"><value>Закрыть</value></data>
+  <data name="EditAlias" xml:space="preserve"><value>Псевдоним…</value></data>
+  <data name="AliasHint" xml:space="preserve"><value>У сохранения и его копий общий псевдоним. Очистите поле, чтобы удалить его.</value></data>
+  <data name="LiveEdit" xml:space="preserve"><value>Live Edit</value></data>
+  <data name="LiveField" xml:space="preserve"><value>Параметр</value></data>
+  <data name="LiveTarget" xml:space="preserve"><value>Игрок или предмет</value></data>
+  <data name="LiveValue" xml:space="preserve"><value>Текущее значение</value></data>
+  <data name="LiveApply" xml:space="preserve"><value>Применить</value></data>
+  <data name="LiveOffline" xml:space="preserve"><value>Запустите R.E.P.O. с плагином Live Edit для BepInEx.</value></data>
+  <data name="LiveConnected" xml:space="preserve"><value>Активная игра · {0}</value></data>
+  <data name="LiveApplied" xml:space="preserve"><value>Изменение применено · {0}</value></data>
+  <data name="LiveHostOnly" xml:space="preserve"><value>Live Edit доступен в одиночной игре или хозяину закрытого лобби.</value></data>
+  <data name="LiveNoRun" xml:space="preserve"><value>Войдите на уровень или в магазин и дождитесь загрузки.</value></data>
+  <data name="LiveMultiple" xml:space="preserve"><value>Закройте другие экземпляры R.E.P.O. с Live Edit.</value></data>
+  <data name="LiveStale" xml:space="preserve"><value>Уровень или доступное значение изменилось. Обновите список и выберите его снова.</value></data>
+  <data name="LiveUnknownResult" xml:space="preserve"><value>Игра не отвечает. Обновите список, чтобы проверить результат.</value></data>
+  <data name="LiveError" xml:space="preserve"><value>Ошибка подключения. Проверьте совместимость плагина с игрой и менеджером.</value></data>
+  <data name="LiveActiveRun" xml:space="preserve"><value>Текущий сеанс</value></data>
+  <data name="AutoBackupOff" xml:space="preserve"><value>Автоматические копии отключены</value></data>
+  <data name="AutoBackupToggle" xml:space="preserve"><value>Включить автоматическое копирование</value></data>
+  <data name="AutoBackupOffHint" xml:space="preserve"><value>Включите наблюдение в этом меню, чтобы создавать копии, пока менеджер открыт.</value></data>
 </root>

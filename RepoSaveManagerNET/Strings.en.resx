@@ -256,4 +256,24 @@
   <data name="AboutFugue" xml:space="preserve"><value>Fugue Icons by Yusuke Kamiyamane. Creative Commons Attribution 3.0 Unported license.</value></data>
   <data name="AboutLicense" xml:space="preserve"><value>Application license: GNU General Public License, version 2.</value></data>
   <data name="AboutClose" xml:space="preserve"><value>Close</value></data>
+  <data name="EditAlias" xml:space="preserve"><value>Alias…</value></data>
+  <data name="AliasHint" xml:space="preserve"><value>The save and its backups share the same alias. Clear the field to remove it.</value></data>
+  <data name="LiveEdit" xml:space="preserve"><value>Live Edit</value></data>
+  <data name="LiveField" xml:space="preserve"><value>Stat</value></data>
+  <data name="LiveTarget" xml:space="preserve"><value>Player or item</value></data>
+  <data name="LiveValue" xml:space="preserve"><value>Live value</value></data>
+  <data name="LiveApply" xml:space="preserve"><value>Apply</value></data>
+  <data name="LiveOffline" xml:space="preserve"><value>Start R.E.P.O. with the Live Edit BepInEx plugin.</value></data>
+  <data name="LiveConnected" xml:space="preserve"><value>Active run · {0}</value></data>
+  <data name="LiveApplied" xml:space="preserve"><value>Change applied · {0}</value></data>
+  <data name="LiveHostOnly" xml:space="preserve"><value>Live Edit requires single-player or the host of a private lobby.</value></data>
+  <data name="LiveNoRun" xml:space="preserve"><value>Enter a level or the shop and wait for it to finish loading.</value></data>
+  <data name="LiveMultiple" xml:space="preserve"><value>Close other instances of R.E.P.O. running Live Edit before continuing.</value></data>
+  <data name="LiveStale" xml:space="preserve"><value>The level or available value changed. Refresh and select it again.</value></data>
+  <data name="LiveUnknownResult" xml:space="preserve"><value>The game stopped responding. Refresh to check whether the change applied.</value></data>
+  <data name="LiveError" xml:space="preserve"><value>Connection error. Check that the Live Edit plugin is compatible with the game and manager.</value></data>
+  <data name="LiveActiveRun" xml:space="preserve"><value>Current session</value></data>
+  <data name="AutoBackupOff" xml:space="preserve"><value>Automatic backup off</value></data>
+  <data name="AutoBackupToggle" xml:space="preserve"><value>Enable automatic backup</value></data>
+  <data name="AutoBackupOffHint" xml:space="preserve"><value>Enable monitoring from this menu to capture backups while the manager is open.</value></data>
 </root>

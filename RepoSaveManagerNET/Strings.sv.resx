@@ -256,4 +256,24 @@
   <data name="AboutFugue" xml:space="preserve"><value>Fugue-ikoner av Yusuke Kamiyamane. Creative Commons Attribution 3.0 Unported-licens.</value></data>
   <data name="AboutLicense" xml:space="preserve"><value>Programlicens: GNU General Public License, version 2.</value></data>
   <data name="AboutClose" xml:space="preserve"><value>Stäng</value></data>
+  <data name="EditAlias" xml:space="preserve"><value>Alias…</value></data>
+  <data name="AliasHint" xml:space="preserve"><value>Sparfilen och dess kopior delar alias. Töm fältet för att ta bort det.</value></data>
+  <data name="LiveEdit" xml:space="preserve"><value>Live Edit</value></data>
+  <data name="LiveField" xml:space="preserve"><value>Statistik</value></data>
+  <data name="LiveTarget" xml:space="preserve"><value>Spelare eller föremål</value></data>
+  <data name="LiveValue" xml:space="preserve"><value>Värde i spelet</value></data>
+  <data name="LiveApply" xml:space="preserve"><value>Verkställ</value></data>
+  <data name="LiveOffline" xml:space="preserve"><value>Starta R.E.P.O. med BepInEx-tillägget Live Edit.</value></data>
+  <data name="LiveConnected" xml:space="preserve"><value>Aktiv omgång · {0}</value></data>
+  <data name="LiveApplied" xml:space="preserve"><value>Ändringen har verkställts · {0}</value></data>
+  <data name="LiveHostOnly" xml:space="preserve"><value>Live Edit kräver enspelarläge eller att du är värd för en privat lobby.</value></data>
+  <data name="LiveNoRun" xml:space="preserve"><value>Gå in i en nivå eller butik och vänta tills den laddats.</value></data>
+  <data name="LiveMultiple" xml:space="preserve"><value>Stäng andra instanser av R.E.P.O. som kör Live Edit.</value></data>
+  <data name="LiveStale" xml:space="preserve"><value>Nivån eller det tillgängliga värdet ändrades. Uppdatera och välj igen.</value></data>
+  <data name="LiveUnknownResult" xml:space="preserve"><value>Spelet svarar inte. Uppdatera för att kontrollera om ändringen verkställdes.</value></data>
+  <data name="LiveError" xml:space="preserve"><value>Anslutningsfel. Kontrollera att tillägget fungerar med spelet och hanteraren.</value></data>
+  <data name="LiveActiveRun" xml:space="preserve"><value>Aktuell session</value></data>
+  <data name="AutoBackupOff" xml:space="preserve"><value>Automatisk säkerhetskopiering av</value></data>
+  <data name="AutoBackupToggle" xml:space="preserve"><value>Aktivera automatisk säkerhetskopiering</value></data>
+  <data name="AutoBackupOffHint" xml:space="preserve"><value>Aktivera bevakning i den här menyn för att skapa kopior medan hanteraren är öppen.</value></data>
 </root>

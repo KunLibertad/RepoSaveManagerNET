@@ -256,4 +256,24 @@
   <data name="AboutFugue" xml:space="preserve"><value>Fugue 图标由 Yusuke Kamiyamane 创作，采用 Creative Commons Attribution 3.0 Unported 许可协议。</value></data>
   <data name="AboutLicense" xml:space="preserve"><value>应用许可：GNU General Public License 第 2 版。</value></data>
   <data name="AboutClose" xml:space="preserve"><value>关闭</value></data>
+  <data name="EditAlias" xml:space="preserve"><value>别名…</value></data>
+  <data name="AliasHint" xml:space="preserve"><value>存档及其备份共用同一个别名。清空此字段即可移除别名。</value></data>
+  <data name="LiveEdit" xml:space="preserve"><value>Live Edit</value></data>
+  <data name="LiveField" xml:space="preserve"><value>属性</value></data>
+  <data name="LiveTarget" xml:space="preserve"><value>玩家或道具</value></data>
+  <data name="LiveValue" xml:space="preserve"><value>实时数值</value></data>
+  <data name="LiveApply" xml:space="preserve"><value>应用</value></data>
+  <data name="LiveOffline" xml:space="preserve"><value>请使用 BepInEx 的 Live Edit 插件启动 R.E.P.O.。</value></data>
+  <data name="LiveConnected" xml:space="preserve"><value>当前游戏 · {0}</value></data>
+  <data name="LiveApplied" xml:space="preserve"><value>更改已应用 · {0}</value></data>
+  <data name="LiveHostOnly" xml:space="preserve"><value>Live Edit 仅可用于单人游戏或私人房间的房主。</value></data>
+  <data name="LiveNoRun" xml:space="preserve"><value>进入关卡或商店，等待加载完成。</value></data>
+  <data name="LiveMultiple" xml:space="preserve"><value>请先关闭其他运行 Live Edit 的 R.E.P.O. 实例。</value></data>
+  <data name="LiveStale" xml:space="preserve"><value>关卡或可用数值已变更。请刷新并重新选择。</value></data>
+  <data name="LiveUnknownResult" xml:space="preserve"><value>游戏没有响应。请刷新以确认更改是否生效。</value></data>
+  <data name="LiveError" xml:space="preserve"><value>连接错误。请检查插件是否兼容当前游戏和存档管理器。</value></data>
+  <data name="LiveActiveRun" xml:space="preserve"><value>当前会话</value></data>
+  <data name="AutoBackupOff" xml:space="preserve"><value>自动备份已关闭</value></data>
+  <data name="AutoBackupToggle" xml:space="preserve"><value>启用自动备份</value></data>
+  <data name="AutoBackupOffHint" xml:space="preserve"><value>在此菜单中启用监控，即可在管理器打开时创建备份。</value></data>
 </root>

@@ -256,4 +256,24 @@
   <data name="AboutFugue" xml:space="preserve"><value>Fugue-Symbole von Yusuke Kamiyamane. Lizenz Creative Commons Attribution 3.0 Unported.</value></data>
   <data name="AboutLicense" xml:space="preserve"><value>Programmlizenz: GNU General Public License, Version 2.</value></data>
   <data name="AboutClose" xml:space="preserve"><value>Schließen</value></data>
+  <data name="EditAlias" xml:space="preserve"><value>Alias…</value></data>
+  <data name="AliasHint" xml:space="preserve"><value>Spielstand und Sicherungen verwenden denselben Alias. Leere das Feld, um ihn zu entfernen.</value></data>
+  <data name="LiveEdit" xml:space="preserve"><value>Live Edit</value></data>
+  <data name="LiveField" xml:space="preserve"><value>Statistik</value></data>
+  <data name="LiveTarget" xml:space="preserve"><value>Spieler oder Objekt</value></data>
+  <data name="LiveValue" xml:space="preserve"><value>Live-Wert</value></data>
+  <data name="LiveApply" xml:space="preserve"><value>Anwenden</value></data>
+  <data name="LiveOffline" xml:space="preserve"><value>Starte R.E.P.O. mit der BepInEx-Erweiterung Live Edit.</value></data>
+  <data name="LiveConnected" xml:space="preserve"><value>Aktiver Spielstand · {0}</value></data>
+  <data name="LiveApplied" xml:space="preserve"><value>Änderung angewendet · {0}</value></data>
+  <data name="LiveHostOnly" xml:space="preserve"><value>Live Edit erfordert den Einzelspielermodus oder den Host einer privaten Lobby.</value></data>
+  <data name="LiveNoRun" xml:space="preserve"><value>Betritt ein Level oder den Laden und warte, bis alles geladen ist.</value></data>
+  <data name="LiveMultiple" xml:space="preserve"><value>Schließe zuvor weitere R.E.P.O.-Instanzen mit Live Edit.</value></data>
+  <data name="LiveStale" xml:space="preserve"><value>Das Level oder der verfügbare Wert hat sich geändert. Aktualisiere die Liste und wähle erneut.</value></data>
+  <data name="LiveUnknownResult" xml:space="preserve"><value>Das Spiel antwortet nicht mehr. Aktualisiere die Liste, um die Änderung zu prüfen.</value></data>
+  <data name="LiveError" xml:space="preserve"><value>Verbindungsfehler. Prüfe die Kompatibilität der Erweiterung mit Spiel und Verwaltung.</value></data>
+  <data name="LiveActiveRun" xml:space="preserve"><value>Aktuelle Sitzung</value></data>
+  <data name="AutoBackupOff" xml:space="preserve"><value>Automatische Sicherung aus</value></data>
+  <data name="AutoBackupToggle" xml:space="preserve"><value>Automatische Sicherung aktivieren</value></data>
+  <data name="AutoBackupOffHint" xml:space="preserve"><value>Aktiviere die Überwachung in diesem Menü, um bei geöffneter Verwaltung Sicherungen zu erstellen.</value></data>
 </root>

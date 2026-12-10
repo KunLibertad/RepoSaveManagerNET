@@ -12,17 +12,20 @@ internal static partial class SaveFiles
     // A Windows rename can fail if this process still has the destination open.
     private static readonly object SharedFileAccess = new();
 
+    // Serialize automatic snapshot deletion with capture and history rotation.
+    internal static object AutomaticBackupAccess { get; } = new();
+
     public static string GameFolder { get; } = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),
         "AppData", "LocalLow", "semiwork", "Repo", "saves");
 
-    public static string BackupFolder { get; } = Path.Combine(
+    public static string AppDataFolder { get; } = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-        "RepoSaveManagerNET", "Backups");
+        "RepoSaveManagerNET");
 
-    public static string AutoBackupFolder { get; } = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-        "RepoSaveManagerNET", "AutomaticBackups");
+    public static string BackupFolder { get; } = Path.Combine(AppDataFolder, "Backups");
+
+    public static string AutoBackupFolder { get; } = Path.Combine(AppDataFolder, "AutomaticBackups");
 
     /// <summary>
     /// Finds slot files stored directly in the supplied directory or in a subfolder named after the slot.
@@ -51,6 +54,9 @@ internal static partial class SaveFiles
     public static IEnumerable<string> AutomaticBackups(string folder) =>
         GameSaves(folder).Concat(AutomaticHistory(folder));
 
+    /// <summary>
+    /// Enumerates prior revisions under History/&lt;slot&gt;/&lt;content hash&gt;, preserving the original slot layout.
+    /// </summary>
     public static IEnumerable<string> AutomaticHistory(string folder, string? slotName = null)
     {
         string history = Path.Combine(folder, "History");
@@ -68,6 +74,36 @@ internal static partial class SaveFiles
 
     public static string AutomaticHistoryFolder(string folder, string slotName) =>
         Path.Combine(folder, "History", Path.GetFileNameWithoutExtension(slotName));
+
+    internal static string DeletedRevisionPath(string path) => Path.ChangeExtension(path, ".deleted");
+
+    /// <summary>
+    /// Deletes a snapshot even when monitoring is disabled. A deleted latest revision stays suppressed
+    /// until the game save contents change.
+    /// </summary>
+    public static void DeleteAutomaticBackup(string backupFolder, string path)
+    {
+        if (!IsSlot(path))
+            throw new InvalidDataException(UiLanguage.T("InvalidSlot"));
+
+        string name = Path.GetFileName(path);
+        string latest = SlotPath(backupFolder, name, IsNested(path));
+        lock (AutomaticBackupAccess)
+        {
+            if (string.Equals(path, latest, StringComparison.OrdinalIgnoreCase))
+            {
+                byte[] snapshot = ReadShared(path, out _);
+                WriteAtomically(DeletedRevisionPath(path), SHA256.HashData(snapshot));
+                File.Delete(path);
+                return;
+            }
+
+            if (!AutomaticHistory(backupFolder, name).Contains(path, StringComparer.OrdinalIgnoreCase))
+                throw new InvalidDataException(UiLanguage.T("InvalidSlot"));
+
+            DeleteHistoricalBackup(path);
+        }
+    }
 
     public static void DeleteHistoricalBackup(string path)
     {

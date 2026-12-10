@@ -17,8 +17,12 @@ public partial class Form1 : Form
         public bool IsBackup => Source != SaveSource.Game;
     }
 
-    private readonly ToolStripStatusLabel autoBackupStatus = new() { BorderSides = ToolStripStatusLabelBorderSides.Left };
+    private readonly ToolStripDropDownButton autoBackupStatus = new();
+    private readonly ToolStripMenuItem autoBackupToggle = new();
+    private readonly System.Windows.Forms.Timer refreshTimer = new() { Interval = 500 };
     private readonly ToolStripButton deleteButton = new();
+    private readonly ToolStripButton aliasButton = new();
+    private readonly ToolStripButton liveButton = new();
     private readonly ToolStripButton playButton = new() { Alignment = ToolStripItemAlignment.Right };
     private readonly ToolStripButton aboutButton = new() { Alignment = ToolStripItemAlignment.Right };
     private AutoBackupMonitor? autoBackup;
@@ -33,6 +37,8 @@ public partial class Form1 : Form
         saves.Groups.Add(new ListViewGroup());
         saves.Groups.Add(new ListViewGroup());
         status.ShowItemToolTips = true;
+        autoBackupStatus.DropDownItems.Add(autoBackupToggle);
+        autoBackupToggle.Click += async (_, _) => await ToggleAutoBackupAsync();
         status.Items.Add(autoBackupStatus);
 
         openButton.Image = FugueIcons.Get("folder-open");
@@ -43,6 +49,14 @@ public partial class Form1 : Form
         deleteButton.Image = FugueIcons.Get("bin");
         deleteButton.Click += (_, _) => Run(DeleteSelected);
         toolbar.Items.Add(deleteButton);
+        aliasButton.Click += (_, _) => Run(EditAlias);
+        toolbar.Items.Add(aliasButton);
+        liveButton.Click += (_, _) =>
+        {
+            using var dialog = new LiveEditDialog();
+            dialog.ShowDialog(this);
+        };
+        toolbar.Items.Add(liveButton);
         playButton.Image = FugueIcons.Get("game");
         playButton.Click += (_, _) => LaunchGame();
         toolbar.Items.Add(playButton);
@@ -73,12 +87,11 @@ public partial class Form1 : Form
         toolbar.Items.Add(languageMenu);
         ApplyLanguage(languageMenu);
 
-        var refreshTimer = new System.Windows.Forms.Timer { Interval = 500 };
         refreshTimer.Tick += (_, _) => RefreshFromMonitor();
         Load += (_, _) =>
         {
-            autoBackup = new AutoBackupMonitor(SaveFiles.GameFolder, SaveFiles.AutoBackupFolder);
-            refreshTimer.Start();
+            if (AutoBackupPreference.Load())
+                StartAutoBackup();
             Run(RefreshSaves);
         };
         Disposed += (_, _) =>
@@ -105,8 +118,11 @@ public partial class Form1 : Form
         backupButton.Text = T("Backup");
         restoreButton.Text = T("Restore");
         deleteButton.Text = T("DeleteSave");
+        aliasButton.Text = T("EditAlias");
+        liveButton.Text = T("LiveEdit");
         playButton.Text = T("LaunchGame");
         aboutButton.Text = T("About");
+        autoBackupToggle.Text = T("AutoBackupToggle");
         languageMenu.Text = T("Language");
         foreach (ToolStripMenuItem item in languageMenu.DropDownItems)
             item.Checked = (string?)item.Tag == Culture.Name;
@@ -130,6 +146,7 @@ public partial class Form1 : Form
         backupButton.Enabled = selected is { IsBackup: false, IsReadable: true };
         restoreButton.Enabled = selected is { IsBackup: true, IsReadable: true };
         deleteButton.Enabled = selected is not null;
+        aliasButton.Enabled = selected is not null;
     }
 
     private void RefreshSaves()
@@ -188,20 +205,74 @@ public partial class Form1 : Form
         }
     }
 
+    private void StartAutoBackup()
+    {
+        displayedRevision = 0;
+        autoBackup = new AutoBackupMonitor(SaveFiles.GameFolder, SaveFiles.AutoBackupFolder);
+        refreshTimer.Start();
+        UpdateAutoBackupStatus();
+    }
+
+    private async Task ToggleAutoBackupAsync()
+    {
+        var monitor = autoBackup;
+        try
+        {
+            AutoBackupPreference.Save(monitor is null);
+            if (monitor is null)
+            {
+                StartAutoBackup();
+                return;
+            }
+
+            // Finish the current capture before permitting a new monitor to start.
+            refreshTimer.Stop();
+            autoBackupStatus.Enabled = false;
+            try
+            {
+                await monitor.StopAsync();
+            }
+            finally
+            {
+                autoBackup = null;
+                if (!IsDisposed)
+                {
+                    autoBackupStatus.Enabled = true;
+                    UpdateAutoBackupStatus();
+                }
+            }
+
+            if (!IsDisposed)
+                RefreshSaves();
+        }
+        catch (Exception error) when (SaveFiles.IsFileError(error))
+        {
+            if (!IsDisposed)
+                MessageBox.Show(this, error.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+    }
+
     private void UpdateAutoBackupStatus()
     {
-        bool pending = autoBackup?.HasErrors == true;
-        string text = T(pending ? "AutoBackupDelayed" : "AutoBackupActive");
-        if (autoBackupStatus.Text != text)
+        autoBackupToggle.Checked = autoBackup is not null;
+        var (text, hint) = autoBackup switch
         {
-            autoBackupStatus.Text = text;
-            autoBackupStatus.ToolTipText = T(pending ? "AutoBackupDelayedHint" : "AutoBackupHint");
+            null => ("AutoBackupOff", "AutoBackupOffHint"),
+            { HasErrors: true } => ("AutoBackupDelayed", "AutoBackupDelayedHint"),
+            _ => ("AutoBackupActive", "AutoBackupHint")
+        };
+        string label = T(text);
+        if (autoBackupStatus.Text != label)
+        {
+            autoBackupStatus.Text = label;
+            autoBackupStatus.ToolTipText = T(hint);
         }
     }
 
     private void AddSave(string path, SaveSource source)
     {
-        var row = new ListViewItem(Path.GetFileNameWithoutExtension(path), saves.Groups[(int)source]);
+        string slot = Path.GetFileNameWithoutExtension(path);
+        var row = new ListViewItem(SaveAliases.Get(path) ?? slot, saves.Groups[(int)source]);
         DateTime timestamp = source == SaveSource.ManualBackup ? File.GetCreationTime(path) : File.GetLastWriteTime(path);
         string date = timestamp.ToString("g", Culture);
         bool readable = false;
@@ -214,27 +285,7 @@ public partial class Form1 : Form
                 document.Stats?["currency"]?.ToString() ?? "—",
                 (document.Value("playerNames") as JsonObject)?.Count.ToString() ?? "—",
                 date, T("Available")]);
-            row.ToolTipText = path;
-            if (source == SaveSource.AutomaticBackup)
-            {
-                var names = document.Value("playerNames") as JsonObject;
-                if (document.StatGroup("playerHealth") is { Count: > 0 } health)
-                {
-                    string players = string.Join(", ", health.Select(player =>
-                        $"{names?[player.Key]?.ToString() ?? player.Key} ({player.Value})"));
-                    row.ToolTipText += $"{Environment.NewLine}{T("CurrentHealth")}: {players}";
-                }
-
-                if (document.StatGroup("itemStatBattery") is { Count: > 0 } batteries)
-                {
-                    string charges = string.Join(", ", batteries
-                        .Select(item => item.Value).OfType<JsonValue>()
-                        .Select(value => value.TryGetValue<int>(out int charge) ? (int?)charge : null)
-                        .OfType<int>().Order().Select(charge => $"{charge}%"));
-                    if (charges.Length > 0)
-                        row.ToolTipText += $"{Environment.NewLine}{T("ItemBattery")}: {charges}";
-                }
-            }
+            row.ToolTipText = SaveSummary.Tooltip(document, path);
             readable = true;
         }
         // Keep unreadable saves visible so the list can show which files could not be opened.
@@ -246,6 +297,44 @@ public partial class Form1 : Form
 
         row.Tag = new SaveEntry(path, source, readable);
         saves.Items.Add(row);
+    }
+
+    private void EditAlias()
+    {
+        if (Selected is not SaveEntry entry)
+            return;
+
+        using var dialog = new Form
+        {
+            Text = T("EditAlias"),
+            Icon = Program.WindowIcon,
+            StartPosition = FormStartPosition.CenterParent,
+            FormBorderStyle = FormBorderStyle.FixedDialog,
+            ClientSize = new Size(420, 136),
+            AutoScaleMode = AutoScaleMode.Font,
+            MinimizeBox = false,
+            MaximizeBox = false,
+            ShowInTaskbar = false
+        };
+        var input = new TextBox
+        {
+            Location = new Point(12, 56), Width = 396,
+            Text = SaveAliases.Get(entry.Path) ?? "", MaxLength = SaveAliases.MaxLength
+        };
+        var save = new Button { Text = T("Save"), Location = new Point(212, 96), Width = 94, DialogResult = DialogResult.OK };
+        var cancel = new Button { Text = T("Cancel"), Location = new Point(314, 96), Width = 94, DialogResult = DialogResult.Cancel };
+        dialog.Controls.AddRange([
+            new Label { Text = T("AliasHint"), Location = new Point(12, 12), Size = new Size(396, 40) },
+            input, save, cancel]);
+        dialog.AcceptButton = save;
+        dialog.CancelButton = cancel;
+        dialog.ActiveControl = input;
+        input.SelectAll();
+        if (dialog.ShowDialog(this) == DialogResult.OK)
+        {
+            SaveAliases.Set(entry.Path, input.Text);
+            RefreshSaves();
+        }
     }
 
     private void OpenFile()
@@ -309,7 +398,7 @@ public partial class Form1 : Form
         if (Selected is not { IsBackup: true, IsReadable: true } entry)
             return;
 
-        string name = Path.GetFileName(entry.Path);
+        string name = DisplayName(entry.Path);
         if (MessageBox.Show(this, Format("ConfirmRestore", name),
             Text, MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2)
             != DialogResult.Yes)
@@ -325,7 +414,7 @@ public partial class Form1 : Form
         if (Selected is not SaveEntry entry)
             return;
 
-        string name = Path.GetFileName(entry.Path);
+        string name = DisplayName(entry.Path);
         string group = saves.Groups[(int)entry.Source].Header;
         string date = saves.SelectedItems[0].SubItems[5].Text;
         string message = Format("ConfirmDeleteSave", name, group, date);
@@ -341,6 +430,12 @@ public partial class Form1 : Form
         statusLabel.Text = T("SaveDeleted");
     }
 
+    private static string DisplayName(string path)
+    {
+        string name = Path.GetFileName(path);
+        return SaveAliases.Get(path) is { } alias ? Format("QualifiedField", alias, name) : name;
+    }
+
     private void DeleteEntry(SaveEntry entry)
     {
         switch (entry.Source)
@@ -352,7 +447,7 @@ public partial class Form1 : Form
                 File.Delete(entry.Path);
                 break;
             case SaveSource.AutomaticBackup:
-                autoBackup!.DeleteSnapshot(entry.Path);
+                SaveFiles.DeleteAutomaticBackup(SaveFiles.AutoBackupFolder, entry.Path);
                 break;
         }
     }
