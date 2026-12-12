@@ -1,3 +1,4 @@
+using System.Globalization;
 using static RepoSaveManagerNET.UiLanguage;
 
 namespace RepoSaveManagerNET;
@@ -18,7 +19,7 @@ internal sealed class LiveEditDialog : Form
     private string context = "";
     private bool busy;
     private bool changingSelection;
-    private bool hasEdit;
+    private int? pendingValue;
 
     public LiveEditDialog()
     {
@@ -51,18 +52,23 @@ internal sealed class LiveEditDialog : Form
 
         connection.Text = T("LiveOffline");
         values.SelectedIndexChanged += (_, _) => SelectValue();
-        input.ValueChanged += (_, _) =>
+        input.TextChanged += (_, _) =>
         {
-            if (!changingSelection)
-            {
-                hasEdit = Selected is { } row && input.Value != row.Value;
-                UpdateActions();
-            }
+            if (changingSelection)
+                return;
+
+            // NumericUpDown commits its Value on validation. Check the text while the user is typing.
+            pendingValue = Selected is { } row &&
+                int.TryParse(input.Text, NumberStyles.Integer | NumberStyles.AllowThousands,
+                    CultureInfo.CurrentCulture, out int value) &&
+                value >= row.Minimum && value <= row.Maximum && value != row.Value
+                ? value : null;
+            UpdateActions();
         };
         apply.Click += async (_, _) =>
         {
-            if (Selected is { } row)
-                await Send(new LiveEditRequest { Context = context, Kind = row.Kind, Id = row.Id, Value = (int)input.Value });
+            if (Selected is { } row && pendingValue is int value)
+                await Send(new LiveEditRequest { Context = context, Kind = row.Kind, Id = row.Id, Value = value });
         };
         refresh.Click += async (_, _) =>
         {
@@ -71,7 +77,7 @@ internal sealed class LiveEditDialog : Form
         };
         timer.Tick += async (_, _) =>
         {
-            if (!busy && !hasEdit && !input.ContainsFocus)
+            if (!busy && pendingValue is null && !input.ContainsFocus)
                 await Send(new LiveEditRequest());
         };
         Shown += async (_, _) =>
@@ -97,7 +103,7 @@ internal sealed class LiveEditDialog : Form
             input.Maximum = row.Maximum;
             input.Value = Math.Clamp(row.Value, row.Minimum, row.Maximum);
         }
-        hasEdit = false;
+        pendingValue = null;
         changingSelection = false;
         UpdateActions();
     }
@@ -105,7 +111,7 @@ internal sealed class LiveEditDialog : Form
     private void UpdateActions()
     {
         input.Enabled = !busy && Selected is not null;
-        apply.Enabled = input.Enabled && hasEdit;
+        apply.Enabled = input.Enabled && pendingValue is not null;
         refresh.Enabled = !busy;
     }
 
